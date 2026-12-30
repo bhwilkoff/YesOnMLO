@@ -1429,7 +1429,7 @@
     const unverified = !tc.estimatedMills.verified || !tc.residentialAssessmentRate.verified;
     $('calc-est-note').textContent = unverified
       ? 'The assessment rate and the $25-per-$100,000 estimate are the state’s and the district’s own published figures. The mill number is derived from them. It stays an estimate until the county certifies the ballot language this fall, and this page gets updated when that happens.'
-      : 'Figures reflect the certified ballot language and published official rates.';
+      : 'Figures come from published official rates and the district’s estimate.';
 
     const ex = tc.districtExample;
     $('calc-sources').innerHTML = `
