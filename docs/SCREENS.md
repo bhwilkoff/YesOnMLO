@@ -9,13 +9,13 @@ do, and how often. The columns are explained in the template's `docs/templates/S
 Files: index.html, js/app.js, css/styles.css
 Views: view home
 From: open
-For: learn what this was and take the toolkit for another election
+For: see the result and take the toolkit
 
 | Element | Who | Came to | How often | Owner |
 | --- | --- | --- | --- | --- |
 | The result | a volunteer or neighbor coming back | find out how the vote went | most visits | |
 | Get the toolkit | someone running a school campaign | use these tools for their own election | some visits | |
-| The steps | someone telling their own story | see how to begin | some visits | |
+| What 4A was | a neighbor who wants to know what passed | read what the money is for, with sources | some visits | |
 
 ## Share studio
 
@@ -65,14 +65,3 @@ For: see how the team wrote for each network
 | --- | --- | --- | --- | --- |
 | Each network | a volunteer about to post | know what works there | most visits | |
 | Sources for every number | someone asked to prove a claim | find where a number came from | some visits | |
-
-## Cast receiver
-
-Files: cast/index.html
-Views: page cast
-From: open
-For: nothing yet: a television shows it when a phone casts, and this site has no video
-
-| Element | Who | Came to | How often | Owner |
-| --- | --- | --- | --- | --- |
-| The name | someone who came to this address | know whose page it is | rarely | |
