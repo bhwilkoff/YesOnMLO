@@ -2,7 +2,7 @@
 """No-cache static server for TV / PWA development.
 
 Why this exists: `python3 -m http.server` sends no cache headers, so Chrome
-holds onto tv.js / tv.css / watch.js across reloads and you end up testing a
+holds onto old JS and CSS across reloads and you end up testing a
 STALE build while believing you fixed something. Combined with the app's own
 service worker, an edit can be invisible for the whole session.
 

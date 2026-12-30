@@ -87,6 +87,12 @@ const CAMPAIGN = {
   officialSite: 'https://citizensforlps.org',
   toolkitUrl: 'https://yeson4a.org/',
 
+  /* The Start headline while `outcome` is null. */
+  hero: {
+    headline: 'Our schools have a story. Help your neighbors hear it.',
+    body: 'Tell your own story about these schools, in your own words, to the people who already know you.',
+  },
+
   /*
    * Set this once the election is called, and the home page shows it
    * above everything else. Leave it null for the whole campaign.
@@ -94,7 +100,7 @@ const CAMPAIGN = {
    */
   outcome: {
     headline: '4A, the LPS mill levy override, passed. Thank you.',
-    body: 'The campaign is over. The tools below stay up so you can see how they worked, and the whole toolkit is free to reuse for a future election.',
+    body: 'Littleton Public Schools voters approved it, and the campaign is over. Its storytelling toolkit is free to reuse for your own election.',
     sourceId: 'arapahoeResults2026',
     repoUrl: 'https://github.com/bhwilkoff/YesOnMLO',
   },
@@ -126,15 +132,15 @@ const CAMPAIGN = {
    */
   ballotSummary: [
     {
-      text: 'It is Ballot Issue 4A. On August 13, 2026, the LPS Board of Education voted to place a $10 million mill levy override on the November ballot. The vote was 5–0. The district faces a $10.6 million budget gap and balanced this year with one-time measures: central-office staffing cuts, operating-budget reductions and restructuring, a wage freeze, and an unpaid furlough day on March 19, 2027.',
+      text: '4A was a $10 million mill levy override. On August 13, 2026, the LPS Board of Education voted to place it on the November 2026 ballot. The vote was 5–0. The district faced a $10.6 million budget gap and had balanced that year with one-time measures: central-office staffing cuts, operating-budget reductions and restructuring, a wage freeze, and an unpaid furlough day on March 19, 2027.',
       sourceId: 'lpsDollarsAndSense',
     },
     {
-      text: 'If voters say yes, the district has said the ongoing funding goes to keeping teacher pay competitive (a 2% average raise), cancelling the furlough day, targeted math and reading staffing, career-readiness programs, and student safety and mental-health staff. The district says 100% of the money stays local. It estimates the cost at about $25 a year per $100,000 of home value. Its example is a $600,000 home at less than $13 a month.',
+      text: 'The district said the ongoing funding would go to keeping teacher pay competitive (a 2% average raise), cancelling the furlough day, targeted math and reading staffing, career-readiness programs, and student safety and mental-health staff. The district said 100% of the money would stay local. It estimated the cost at about $25 a year per $100,000 of home value. Its example was a $600,000 home at less than $13 a month.',
       sourceId: 'lpsDollarsAndSense',
     },
     {
-      text: 'A mill levy override is additional local property-tax funding a Colorado community can approve for its own school district. It is collected here and controlled by the school board we elect. On your ballot it is 4A — an Arapahoe County coordinated-election ballot issue, not a statewide proposition.',
+      text: 'A mill levy override is additional local property-tax funding a Colorado community can approve for its own school district. It is collected here and controlled by the school board we elect. 4A was an Arapahoe County coordinated-election ballot issue, not a statewide proposition.',
       sourceId: 'crsMlo',
     },
   ],
@@ -146,27 +152,27 @@ const CAMPAIGN = {
   facts: [
     {
       text: 'Before asking voters for anything, LPS closed a $10.6 million gap: $1.1 million cut from central-office staffing, $2.8 million from operating budgets and restructuring, $5.4 million shifted in the general fund, a wage freeze, and an unpaid furlough day on March 19, 2027.',
-      share: 'Before asking voters for anything, LPS closed a $10.6 million gap. $1.1 million cut from the central office. $2.8 million from operating budgets. A wage freeze for every employee. An unpaid furlough day. 4A, the LPS mill levy override, comes after the district did its part.',
+      share: 'Before asking voters for anything, LPS closed a $10.6 million gap. $1.1 million cut from the central office. $2.8 million from operating budgets. A wage freeze for every employee. An unpaid furlough day. 4A, the LPS mill levy override, came after the district did its part.',
       sourceId: 'lpsDollarsAndSense',
     },
     {
-      text: 'The district’s own estimate of the cost: about $25 a year for every $100,000 of home value. Its example: a $600,000 home pays less than $13 a month.',
-      share: 'The district’s own estimate for 4A, the LPS mill levy override, is about $25 a year per $100,000 of home value. Their example is a $600,000 home at less than $13 a month.',
+      text: 'The district’s own estimate of the cost: about $25 a year for every $100,000 of home value. Its example: a $600,000 home would pay less than $13 a month.',
+      share: 'The district’s own estimate for 4A, the LPS mill levy override, was about $25 a year per $100,000 of home value. Their example was a $600,000 home at less than $13 a month.',
       sourceId: 'lpsDollarsAndSense',
     },
     {
-      text: 'The district has said what a yes vote buys: $2.5 million for a 2% average raise so LPS can keep teachers from leaving for neighboring districts, and $800,000 to cancel the March 19, 2027 furlough day and give students that school day back.',
-      share: 'What a yes on 4A buys, according to the district: a 2% average raise so our teachers stop leaving for districts that pay more, and the furlough day cancelled. Kids get March 19 back as a school day. 4A is the LPS mill levy override.',
+      text: 'The district said what a yes vote would buy: $2.5 million for a 2% average raise so LPS can keep teachers from leaving for neighboring districts, and $800,000 to cancel the March 19, 2027 furlough day and give students that school day back.',
+      share: 'What the district said a yes on 4A would buy: a 2% average raise to keep teachers from leaving for districts that pay more, and the furlough day cancelled, so kids get March 19, 2027 back as a school day. 4A is the LPS mill levy override.',
       sourceId: 'lpsDollarsAndSense',
     },
     {
-      text: 'If it fails, the district says the wage freeze stays, more furlough days are possible, and career-readiness programs could be capped. If it passes, 100% of the money stays in LPS schools.',
-      share: 'The district has been plain about it. If 4A, the LPS mill levy override, fails, the wage freeze stays and more furlough days are possible. If it passes, every dollar stays in LPS schools.',
+      text: 'The district said that if 4A failed, the wage freeze would stay, more furlough days would be possible, and career-readiness programs could be capped. If it passed, 100% of the money would stay in LPS schools.',
+      share: 'The district was plain about it. If 4A, the LPS mill levy override, had failed, the wage freeze would have stayed and more furlough days were possible. It passed, and the district said every dollar stays in LPS schools.',
       sourceId: 'lpsDollarsAndSense',
     },
     {
       text: 'The Board of Education’s vote to put this on the ballot was unanimous, 5–0.',
-      share: 'The LPS Board of Education voted 5–0 to put 4A, the mill levy override, in front of voters this November.',
+      share: 'The LPS Board of Education voted 5–0 to put 4A, the mill levy override, in front of voters in November 2026.',
       sourceId: 'cflpsHome',
     },
     {
@@ -180,18 +186,18 @@ const CAMPAIGN = {
       sourceId: 'lpsGfoa32',
     },
     {
-      text: 'LPS voters have approved every recent funding measure: the 2010 override (57.5% yes), 2013 bond (60.3%), 2018 bond (56.8%), and 2020 override (57.7%), per Arapahoe County official results.',
-      share: 'LPS voters have said yes to every recent school funding measure. 2010, 2013, 2018, 2020. Every one passed with at least 56% (Arapahoe County official results).',
+      text: 'Before 4A, LPS voters had approved every recent funding measure: the 2010 override (57.5% yes), 2013 bond (60.3%), 2018 bond (56.8%), and 2020 override (57.7%), per Arapahoe County official results.',
+      share: 'Before 4A, LPS voters had said yes to every recent school funding measure. 2010, 2013, 2018, 2020. Every one passed with at least 56% (Arapahoe County official results).',
       sourceId: 'arapahoeResults',
     },
     {
-      text: 'A mill levy override is additional local funding under Colorado law. It is collected here and controlled by the school board we elect. On the ballot it is 4A.',
+      text: 'A mill levy override is additional local funding under Colorado law. It is collected here and controlled by the school board we elect. On the ballot it was 4A.',
       share: '4A, the LPS mill levy override, is local money under Colorado law. Collected here, spent on our schools, controlled by the school board we elect.',
       sourceId: 'crsMlo',
     },
     {
-      text: 'Arapahoe County mails ballots to every active registered voter starting October 2, 2026. Ballots must be received, not postmarked, by 7:00 p.m. on November 3.',
-      share: 'Ballots start arriving in Arapahoe County mailboxes October 2. No polling place needed. Find 4A, the LPS mill levy override, on yours and get it back by 7 p.m. November 3. Received, not postmarked.',
+      text: 'Arapahoe County mailed ballots to every active registered voter starting October 2, 2026. Ballots had to be received, not postmarked, by 7:00 p.m. on November 3.',
+      share: 'Ballots started arriving in Arapahoe County mailboxes October 2, 2026. 4A, the LPS mill levy override, was on them, and they were due by 7 p.m. November 3. Received, not postmarked.',
       sourceId: 'arapahoeVotes',
     },
   ],
@@ -326,6 +332,8 @@ const CAMPAIGN = {
   forums: {
     sourceId: 'lpsDollarsAndSense',
     host: 'Superintendent Todd Lambert',
+    heading: 'Ask the superintendent yourself. Bring someone.',
+    intro: 'The district is holding seven public forums this fall. Superintendent Todd Lambert walks through the budget and 4A, and then the room asks questions. These are the district’s meetings, so there is no campaigning in them. That is also why a neighbor who hasn’t decided will come if you ask.',
     sessions: [
       { date: '2026-09-14', time: '5:00–6:00 p.m.', place: 'Newton Middle School' },
       { date: '2026-09-15', time: '6:00–7:00 p.m.', place: 'Goddard Middle School' },
@@ -362,6 +370,8 @@ const CAMPAIGN = {
    */
   campaignMeetings: {
     host: 'Citizens for LPS',
+    heading: 'And two that we host',
+    intro: 'Citizens for LPS is holding two more information meetings in October, after ballots land. Come learn what 4A does and ask whatever you want. These are ours, so bring the questions you’d want a campaign to answer.',
     // Campaign-reported 2026-09-09. There is NO public listing yet, so
     // this carries a plain-language note instead of a sourceId — citing
     // the Aug 19 news post would imply a source that doesn't cover it.
@@ -395,7 +405,7 @@ const CAMPAIGN = {
   playbook: [
     {
       name: 'Facebook',
-      role: 'where the votes are',
+      role: 'where the votes were',
       how: 'Local groups matter more than pages. Post your story in the neighborhood and school groups you already belong to, as yourself. Comment early and kindly on other supporters’ posts. The first hour decides how far a post goes. Events and live video reach grandparents.',
     },
     {
@@ -406,7 +416,7 @@ const CAMPAIGN = {
     {
       name: 'Nextdoor',
       role: 'neighbors and seniors. Careful here',
-      how: 'Nextdoor allows civil discussion of a local ballot measure in the main feed and does not allow over-posting about it. So one post per phase, as a resident. Why you are voting yes. Answer questions kindly. Link to citizensforlps.org. Step back. Nobody argues in a Nextdoor thread. Repeats break the guidelines and cost goodwill.',
+      how: 'Nextdoor allows civil discussion of a local ballot measure in the main feed and does not allow over-posting about it. So one post per phase, as a resident. Why you back it. Answer questions kindly. Link to citizensforlps.org. Step back. Nobody argues in a Nextdoor thread. Repeats break the guidelines and cost goodwill.',
     },
     {
       name: 'LinkedIn',

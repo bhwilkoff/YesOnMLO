@@ -126,6 +126,14 @@ a:hover { text-decoration-thickness: 2px; }
   -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 34px), transparent);
   mask-image: linear-gradient(to right, #000 calc(100% - 34px), transparent);
 }
+.site-nav.is-scrolled {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 34px);
+  mask-image: linear-gradient(to right, transparent, #000 34px);
+}
+.site-nav.is-scrolled.is-scrollable {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 34px, #000 calc(100% - 34px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 34px, #000 calc(100% - 34px), transparent);
+}
 .site-nav {
   max-width: 720px; margin: var(--s3) auto 0;
   display: flex; gap: var(--s2); overflow-x: auto;
@@ -163,13 +171,6 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: 0.78rem; font-weight: 700; text-transform: uppercase;
   letter-spacing: 0.12em; color: var(--green-deep); margin-bottom: var(--s3);
 }
-.outcome-note {
-  margin-top: var(--s6);
-  padding: var(--s4);
-  border-left: 4px solid var(--green);
-  background: var(--paper-raised);
-}
-.outcome-headline { font-weight: 700; margin-bottom: var(--s2); }
 .hero { padding-top: var(--s6); }
 .hero-title, .view-heading {
   font-family: var(--serif); font-weight: 700; color: var(--ink);
@@ -204,16 +205,6 @@ a:hover { text-decoration-thickness: 2px; }
   content: "\2605"; position: absolute; left: 0; top: 0.05em;
   color: var(--green); font-size: 0.9em;
 }
-
-/* ---- Steps (home) ---- */
-.steps { display: grid; gap: var(--s6); margin-bottom: var(--s6); }
-.step { display: flex; gap: var(--s4); align-items: flex-start; }
-.step-num {
-  font-family: var(--serif); font-size: 2.4rem; font-weight: 700; line-height: 1;
-  color: var(--green); flex-shrink: 0; min-width: 1.2em;
-}
-.step-title { font-weight: 700; margin-bottom: var(--s1); }
-.step-body { color: var(--ink-soft); margin-bottom: var(--s2); max-width: 52ch; }
 
 /* ---- Buttons & links ---- */
 .btn {
@@ -325,9 +316,10 @@ a:hover { text-decoration-thickness: 2px; }
 .calc-step-label { color: var(--ink-soft); }
 .calc-step-math { font-size: 0.8rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .calc-step-value { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.calc-result { padding-top: var(--s4); }
+.calc-result { padding-top: var(--s4); flex-wrap: wrap; row-gap: var(--s2); }
 .calc-result .calc-step-value {
   font-family: var(--serif); font-size: 1.6rem; color: var(--ink);
+  font-variant-numeric: normal; /* Lora's tabular figures spread the words apart */
   background: linear-gradient(to top, var(--hl-wash) 0 40%, transparent 40%);
   padding: 0 4px;
 }
@@ -348,7 +340,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* ---- Footer ---- */
 .site-footer {
-  flex-shrink: 0; padding: var(--s4);
+  padding: var(--s4);
   border-top: 1px solid var(--hairline); background: var(--paper);
 }
 .footer-line {
@@ -495,7 +487,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* ---- Step 4: honest fit + the always-there fallback ---- */
 .target-actions { display: flex; flex-wrap: wrap; gap: var(--s3); align-items: center; }
-.target-actions .btn { text-decoration: none; }
+a.btn { text-decoration: none; }
 .fit-line { font-size: 0.88rem; margin-bottom: var(--s3); color: var(--ink-soft); }
 .fit-ok { color: var(--green-deep); }
 .fit-over { color: var(--estimate); font-weight: 600; }

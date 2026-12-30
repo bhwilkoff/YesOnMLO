@@ -79,6 +79,16 @@
     }
     document.title = VIEW_TITLES[name];
     $('main-content').scrollTop = 0;
+    showActiveTab();
+  }
+
+  /* On a phone the tabs scroll sideways; the open one is never off the edge. */
+  function showActiveTab() {
+    const nav = document.querySelector('.site-nav');
+    const tab = nav && nav.querySelector('.active');
+    if (!tab) return;
+    const n = nav.getBoundingClientRect(), t = tab.getBoundingClientRect();
+    if (t.left < n.left || t.right > n.right) nav.scrollLeft += t.left - n.left - (n.width - t.width) / 2;
   }
 
   document.addEventListener('click', (e) => {
@@ -124,12 +134,12 @@
   ================================================================ */
   function renderOutcome() {
     const o = CAMPAIGN.outcome;
-    if (!o) return;
+    const hero = o || CAMPAIGN.hero;
     const el = $('outcome-note');
     el.innerHTML = `
-      <p class="outcome-headline">${escHtml(o.headline)}</p>
-      <p>${escHtml(o.body)} ${srcLink(o.sourceId)}
-        <a href="${o.repoUrl}" target="_blank" rel="noopener">Get the toolkit</a></p>`;
+      <h1 class="hero-title">${escHtml(hero.headline)}</h1>
+      <p class="hero-lede">${escHtml(hero.body)}${o ? ` ${srcLink(o.sourceId)}` : ''}</p>
+      ${o ? `<p class="cta-row"><a class="btn btn-quiet" href="${o.repoUrl}" target="_blank" rel="noopener">Get the toolkit</a></p>` : ''}`;
     el.hidden = false;
   }
 
@@ -173,6 +183,8 @@
     const upcoming = upcomingCampaignMeetings();
     if (!upcoming.length) { list.innerHTML = ''; return; }
     list.innerHTML = `
+      <h2 class="section-title">${escHtml(cm.heading)}</h2>
+      <p class="body">${escHtml(cm.intro)}</p>
       <ul class="forum-list">${upcoming.map((s) => `
         <li class="forum-row">
           <div class="forum-when">
@@ -192,11 +204,10 @@
     if (!list) return;
     const upcoming = upcomingForums();
     const src = srcLink(CAMPAIGN.forums.sourceId);
-    if (!upcoming.length) {
-      list.innerHTML = `<p class="body">The district's forums are over. What they covered is still on the Dollars and Sense page.</p>${src}`;
-      return;
-    }
+    if (!upcoming.length) { list.innerHTML = ''; return; }
     list.innerHTML = `
+      <h2 class="section-title">${escHtml(CAMPAIGN.forums.heading)}</h2>
+      <p class="body">${escHtml(CAMPAIGN.forums.intro)}</p>
       <ul class="forum-list">${upcoming.map((s) => `
         <li class="forum-row">
           <div class="forum-when">
@@ -383,7 +394,7 @@
     return [
       { ok: PLACE_RE.test(text), label: 'Names a real place', hint: 'a school, a neighborhood, "Littleton" or "Centennial"' },
       { ok: PERSON_RE.test(text), label: 'Has a person in it', hint: 'a teacher, a kid, a neighbor. Someone the reader can picture' },
-      { ok: ASK_RE.test(text), label: 'Makes the ask', hint: 'say “I’m voting yes on 4A,” once' },
+      { ok: ASK_RE.test(text), label: 'Makes the ask', hint: 'say “yes on 4A” once' },
       { ok: words > 0 && words <= 120, label: 'Readable at a red light', hint: `${words} words. Under 120 gets read. Longer is fine for email or Nextdoor` },
     ];
   }
@@ -538,7 +549,7 @@
     const ctx = canvas.getContext('2d');
     const look = CARD_LOOKS[cardState.look] || CARD_LOOKS.paper;
     const type = CARD_TYPES[cardState.type] || CARD_TYPES.serif;
-    const text = $('card-text').value.trim() || 'I’m voting yes on 4A, the LPS mill levy override.';
+    const text = $('card-text').value.trim() || '4A, the LPS mill levy override, passed.';
     const sign = cardState.sign.trim();
     const photo = cardState.source === 'photo' && cardPhoto;
     const onShade = photo && cardState.overlay === 'shade';
@@ -933,7 +944,7 @@
       ],
       desktopNote: 'If no mail app opens, your words are copied. Paste them into Gmail or whatever you use.',
       mode: 'url', scheme: true, limit: 1500,
-      url: (text) => `mailto:?subject=${encodeURIComponent('Why I’m voting yes on 4A')}&body=${encodeURIComponent(text + '\n\n' + SITE_URL)}`,
+      url: (text) => `mailto:?subject=${encodeURIComponent('My story about 4A')}&body=${encodeURIComponent(text + '\n\n' + SITE_URL)}`,
       button: 'Open a draft',
     },
     {
@@ -1163,10 +1174,10 @@
         if (includeCard() && canShareFiles) {
           const blob = await cardBlob();
           const file = new File([blob], 'lps-story-card.png', { type: 'image/png' });
-          const payload = { title: 'Why I’m voting yes on 4A', text: text + '\n' + SITE_URL, files: [file] };
+          const payload = { title: 'My story about 4A', text: text + '\n' + SITE_URL, files: [file] };
           await navigator.share(navigator.canShare(payload) ? payload : { title: payload.title, text, url: SITE_URL });
         } else {
-          await navigator.share({ title: 'Why I’m voting yes on 4A', text, url: SITE_URL });
+          await navigator.share({ title: 'My story about 4A', text, url: SITE_URL });
         }
         markSent('native');
       } catch {
@@ -1418,7 +1429,7 @@
     const unverified = !tc.estimatedMills.verified || !tc.residentialAssessmentRate.verified;
     $('calc-est-note').textContent = unverified
       ? 'The assessment rate and the $25-per-$100,000 estimate are the state’s and the district’s own published figures. The mill number is derived from them. It stays an estimate until the county certifies the ballot language this fall, and this page gets updated when that happens.'
-      : 'Figures reflect the certified ballot language and published official rates.';
+      : 'Figures come from published official rates and the district’s estimate.';
 
     const ex = tc.districtExample;
     $('calc-sources').innerHTML = `
@@ -1426,7 +1437,7 @@
       Assessment rate (7.05% for 2026): <a href="${SOURCES[tc.residentialAssessmentRate.sourceId].url}" target="_blank" rel="noopener">${escHtml(SOURCES[tc.residentialAssessmentRate.sourceId].label)}</a>.
       The district's estimate, "approximately $25 annually for every $100,000 of home value":
       <a href="${SOURCES[tc.perHundredK.sourceId].url}" target="_blank" rel="noopener">${escHtml(SOURCES[tc.perHundredK.sourceId].label)}</a>.
-      The mill figure here (${tc.estimatedMills.value}) is derived from those two numbers; the certified ballot language will set the final figure.
+      The mill figure here (${tc.estimatedMills.value}) is derived from those two numbers; the county’s certified figure is the one that counts.
       The formula is the county assessor's: home value &times; assessment rate &times; mills &divide; 1,000.`;
 
     ['calc-home-value', 'calc-mills', 'calc-rate'].forEach((id) => {
@@ -1439,8 +1450,7 @@
     $('calc-share').addEventListener('click', () => {
       const { monthly } = calcNumbers();
       setDraft(
-        `I did the math for our house. 4A, the LPS mill levy override, works out to about ${fmtUSD(monthly, 2)} a month for us. ` +
-        `For that, teachers get a raise instead of a freeze, the furlough day comes off the calendar, and every dollar stays in LPS schools. I’m voting yes.`
+        `I did the math for our house. 4A, the LPS mill levy override, works out to about ${fmtUSD(monthly, 2)} a month for us.`
       );
       cardTextTouched = false;
       showView('studio');
@@ -2030,13 +2040,14 @@
   function trackNavOverflow() {
     const nav = document.querySelector('.site-nav');
     if (!nav) return;
-    const update = () => nav.classList.toggle('is-scrollable', nav.scrollWidth > nav.clientWidth + 1);
+    // Fade whichever side has tabs off the edge.
+    const update = () => {
+      nav.classList.toggle('is-scrolled', nav.scrollLeft > 1);
+      nav.classList.toggle('is-scrollable', nav.scrollLeft + nav.clientWidth < nav.scrollWidth - 1);
+    };
     update();
     window.addEventListener('resize', update, { passive: true });
-    nav.addEventListener('scroll', () => {
-      nav.classList.toggle('is-scrollable',
-        nav.scrollWidth > nav.clientWidth + 1 && nav.scrollLeft + nav.clientWidth < nav.scrollWidth - 1);
-    }, { passive: true });
+    nav.addEventListener('scroll', update, { passive: true });
   }
 
   function init() {

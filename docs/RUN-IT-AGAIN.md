@@ -51,8 +51,8 @@ hardcoded, so nothing is left to find on your own.
 | Step | File | What to change |
 |---|---|---|
 | 1 | `docs/campaign/CAMPAIGN-BRIEF.md` | Replace every fact, with a source for each one. **This goes first.** Everything else comes from here |
-| 2 | `js/data.js` | `SOURCES`, then `CAMPAIGN`: `officialSite`, `toolkitUrl`, `measure`, `ballotSummary`, `facts`, `storyPrompts`, `taxCalc`, `forums`, `carPainting`, `campaignMeetings`, `placeNames`, `playbook`. Set `outcome` to `null` |
-| 3 | `index.html` | Title and meta tags, hero text, logo alt text, footer links, "Paid for by" text |
+| 2 | `js/data.js` | `SOURCES`, then `CAMPAIGN`: `officialSite`, `toolkitUrl`, `hero`, `measure`, `ballotSummary`, `facts`, `storyPrompts`, `taxCalc`, `forums`, `carPainting`, `campaignMeetings`, `placeNames`, `playbook`. Set `outcome` to `null` |
+| 3 | `index.html` | Title and meta tags, the Start eyebrow, logo alt text, footer links, "Paid for by" text |
 | 4 | `js/app.js` | Search for `citizensforlps`, `4A`, `LPS` and `Yes on`. Key spots: `SITE_URL`, the card footer, share titles, default card text, the profile-frame ring text, and the tax-share sentences. Card colors are near the top of the card section |
 | 5 | `css/styles.css` | Colors in `:root` and the dark-mode block. Use your own campaign colors, not the district's |
 | 6 | `branding/yes-on-4a/` | Replace the logo masters, then run `python3 tools/render_brand_assets.py` to regenerate every logo, favicon and app icon. Never crop a logo by hand |
@@ -95,7 +95,7 @@ someone is persuaded is the wrong moment to land them on a tool for volunteers.
 
 ## 5. What you can drop
 
-`android/`, `apple/`, `windows/`, `tv/`, `cast/`, `tv.js`, `tv.css`, and the
+`android/`, `apple/`, `windows/`, and the
 store and TV docs came from the project template and were never used. A campaign
 travels by links, not app installs. Delete them if you like. Nothing on the site
 depends on them.

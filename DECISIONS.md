@@ -1624,3 +1624,14 @@ A new campaign sets `CAMPAIGN.outcome` to `null` and follows `docs/RUN-IT-AGAIN.
 "The yearbook stuff is from the 1990s. Those people aren't students. They are parents and
 grandparents now." Throwback Reels and yearbook posts belong in the archive. Rights and
 personal information still apply to them.
+
+## 064 — The finished site reads as finished, and the unused web-TV and Cast layers are gone
+
+**Date:** 2026-12-30. **Owner:** "Change to past tense" and "Trim each."
+
+4A passed, so the site's own statements about the election are past tense, and Start
+leads with the result and the toolkit. The forum and meeting copy moved to `js/data.js`
+and shows only while a session is still ahead. The smart-TV web layer (`tv.js`,
+`tv.css`, `tv/`), the Cast receiver and sender, and their tests were template files the
+site never loaded; they are removed. Story prompts stay as the campaign wrote them,
+for the next campaign to reuse.
