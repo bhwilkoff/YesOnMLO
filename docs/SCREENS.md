@@ -67,3 +67,10 @@ For: see how the team wrote for each network
 | --- | --- | --- | --- | --- |
 | Each network | a volunteer about to post | know what works there | most visits | |
 | Sources for every number | someone asked to prove a claim | find where a number came from | some visits | |
+
+## Share image
+
+Files: branding/og-image-master.html
+From: open
+For: see, on a shared link, that 4A passed and what the site is
+Controls: none
