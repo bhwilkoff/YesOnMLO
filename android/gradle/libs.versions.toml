@@ -8,7 +8,7 @@
 [versions]
 agp = "9.2.0"                  # AGP 9.x bundles Kotlin support; no separate kotlin.android plugin
 kotlin = "2.1.21"              # stays on the AGP 9.2 stabilized 2.1.x line
-ksp = "2.1.21-1.0.35"          # paired exactly with the Kotlin version
+ksp = "2.1.21-2.0.2"           # paired exactly with the Kotlin version
 compose-bom = "2026.05.00"     # Compose 1.11.1; bumps materials + foundation together
 compose-material3 = "1.5.0-alpha19"   # M3 Expressive APIs (FAB Menu, Floating Toolbar, Wavy Indicators)
 material3-adaptive = "1.1.0"
