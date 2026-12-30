@@ -14,8 +14,9 @@ For: see the result and take the toolkit
 | Element | Who | Came to | How often | Owner |
 | --- | --- | --- | --- | --- |
 | The result | a volunteer or neighbor coming back | find out how the vote went | most visits | |
-| Get the toolkit | someone running a school campaign | use these tools for their own election | some visits | |
-| What 4A was | a neighbor who wants to know what passed | read what the money is for, with sources | some visits | |
+| Get the toolkit | someone running a school campaign | run a campaign like this one in their own town | some visits | |
+| What 4A was | a neighbor who wants to know what passed | know what the money is for | some visits | |
+| Yes on 4A logo | someone who scrolled or wandered off | get back to the first screen | rarely | |
 
 ## Share studio
 
