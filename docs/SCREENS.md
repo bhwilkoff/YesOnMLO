@@ -51,8 +51,8 @@ For: see what the measure costs one household
 | Element | Who | Came to | How often | Owner |
 | --- | --- | --- | --- | --- |
 | Home value, and the monthly figure | a homeowner | know what it means for their own bill | most visits | |
-| Adjust the assumptions | someone who doubts the math | try their own numbers | rarely | |
 | The sources | someone who doubts the math | check where the numbers came from | some visits | |
+| Adjust the assumptions | someone who doubts the math | try their own numbers | rarely | |
 
 ## Playbook
 
