@@ -394,7 +394,7 @@
     return [
       { ok: PLACE_RE.test(text), label: 'Names a real place', hint: 'a school, a neighborhood, "Littleton" or "Centennial"' },
       { ok: PERSON_RE.test(text), label: 'Has a person in it', hint: 'a teacher, a kid, a neighbor. Someone the reader can picture' },
-      { ok: ASK_RE.test(text), label: 'Makes the ask', hint: 'say plainly which way you hope they vote, once' },
+      { ok: ASK_RE.test(text), label: 'Makes the ask', hint: 'say “yes on 4A” once' },
       { ok: words > 0 && words <= 120, label: 'Readable at a red light', hint: `${words} words. Under 120 gets read. Longer is fine for email or Nextdoor` },
     ];
   }

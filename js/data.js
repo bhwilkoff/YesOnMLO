@@ -132,7 +132,7 @@ const CAMPAIGN = {
    */
   ballotSummary: [
     {
-      text: 'It was Ballot Issue 4A. On August 13, 2026, the LPS Board of Education voted to place a $10 million mill levy override on the November 2026 ballot. The vote was 5–0. The district faced a $10.6 million budget gap and had balanced that year with one-time measures: central-office staffing cuts, operating-budget reductions and restructuring, a wage freeze, and an unpaid furlough day on March 19, 2027.',
+      text: '4A was a $10 million mill levy override. On August 13, 2026, the LPS Board of Education voted to place it on the November 2026 ballot. The vote was 5–0. The district faced a $10.6 million budget gap and had balanced that year with one-time measures: central-office staffing cuts, operating-budget reductions and restructuring, a wage freeze, and an unpaid furlough day on March 19, 2027.',
       sourceId: 'lpsDollarsAndSense',
     },
     {
