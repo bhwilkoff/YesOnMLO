@@ -134,12 +134,12 @@
   ================================================================ */
   function renderOutcome() {
     const o = CAMPAIGN.outcome;
-    if (!o) return;
+    const hero = o || CAMPAIGN.hero;
     const el = $('outcome-note');
     el.innerHTML = `
-      <h1 class="hero-title">${escHtml(o.headline)}</h1>
-      <p class="hero-lede">${escHtml(o.body)} ${srcLink(o.sourceId)}</p>
-      <p class="cta-row"><a class="btn btn-quiet" href="${o.repoUrl}" target="_blank" rel="noopener">Get the toolkit</a></p>`;
+      <h1 class="hero-title">${escHtml(hero.headline)}</h1>
+      <p class="hero-lede">${escHtml(hero.body)}${o ? ` ${srcLink(o.sourceId)}` : ''}</p>
+      ${o ? `<p class="cta-row"><a class="btn btn-quiet" href="${o.repoUrl}" target="_blank" rel="noopener">Get the toolkit</a></p>` : ''}`;
     el.hidden = false;
   }
 

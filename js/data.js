@@ -87,6 +87,12 @@ const CAMPAIGN = {
   officialSite: 'https://citizensforlps.org',
   toolkitUrl: 'https://yeson4a.org/',
 
+  /* The Start headline while `outcome` is null. */
+  hero: {
+    headline: 'Our schools have a story. Help your neighbors hear it.',
+    body: 'Tell your own story about these schools, in your own words, to the people who already know you.',
+  },
+
   /*
    * Set this once the election is called, and the home page shows it
    * above everything else. Leave it null for the whole campaign.
