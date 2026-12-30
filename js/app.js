@@ -139,7 +139,7 @@
     el.innerHTML = `
       <h1 class="hero-title">${escHtml(o.headline)}</h1>
       <p class="hero-lede">${escHtml(o.body)} ${srcLink(o.sourceId)}</p>
-      <p class="cta-row"><a class="btn" href="${o.repoUrl}" target="_blank" rel="noopener">Get the toolkit</a></p>`;
+      <p class="cta-row"><a class="btn btn-quiet" href="${o.repoUrl}" target="_blank" rel="noopener">Get the toolkit</a></p>`;
     el.hidden = false;
   }
 

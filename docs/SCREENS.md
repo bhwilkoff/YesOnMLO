@@ -15,8 +15,9 @@ For: see the result and take the toolkit
 | --- | --- | --- | --- | --- |
 | The result | a volunteer or neighbor coming back | find out how the vote went | most visits | |
 | Get the toolkit | someone running a school campaign | run a campaign like this one in their own town | some visits | |
-| What 4A was | a neighbor who wants to know what passed | know what the money is for | some visits | |
-| Yes on 4A logo | someone who scrolled or wandered off | get back to the first screen | rarely | |
+| What the money is for | a neighbor who wants to know what passed | know what the money is for | some visits | |
+| Arapahoe County results | someone who doubts it | check the vote for themselves | rarely | |
+| Yes on 4A logo | someone who followed a shared link | know whose page this is | rarely | |
 
 ## Share studio
 
