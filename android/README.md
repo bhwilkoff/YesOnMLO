@@ -7,10 +7,9 @@ Lives under `/android/` in the same monorepo as web (`/`, `/css/`,
 ## First-time bootstrap
 
 ```sh
-# 1. Generate the Gradle wrapper jar (committed gradle-wrapper.properties
-#    points to Gradle 8.13; the .jar is generated on first run).
+# 1. The Gradle wrapper (9.8.0) is committed. Point it at your SDK once:
 cd android
-gradle wrapper --gradle-version 8.13
+echo "sdk.dir=$HOME/Library/Android/sdk" > local.properties
 
 # 2. Drop your secrets into ~/.gradle/gradle.properties (or this dir's
 #    gradle.properties + add it to .gitignore):
@@ -27,9 +26,8 @@ studio .
 ./gradlew :app:assembleDebug
 ```
 
-If `gradle wrapper` isn't installed locally, install via Homebrew
-(`brew install gradle`) once — the wrapper script self-bootstraps
-after that.
+The wrapper is committed, so `./gradlew` needs no local Gradle
+install.
 
 ## Open in Android Studio without the Gradle CLI
 
