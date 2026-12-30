@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "app": {
+  "web": {
+   "views": "/?view={view}",
+   "network": true
+  }
+ },
+ "fixture": {
+  "version": 1
+ },
+ "never_says": [
+  "Something went wrong",
+  "Couldn't load",
+  "couldn’t load",
+  "NO SUCH SCREEN"
+ ],
+ "routes": {
+  "view home": {
+   "web": {
+    "open": "/"
+   },
+   "expect": "Get the toolkit"
+  },
+  "view studio": {
+   "web": {},
+   "expect": "Four steps, and your story"
+  },
+  "view frame": {
+   "web": {},
+   "expect": "Put 4A on your profile picture"
+  },
+  "view cost": {
+   "web": {},
+   "expect": "What a yes vote costs your household"
+  },
+  "view playbook": {
+   "web": {},
+   "expect": "How we show up, network by network"
+  },
+  "page cast": {
+   "web": {},
+   "expect": "Internet Archive"
+  }
+ },
+ "cannot": {},
+ "owed": []
+}
