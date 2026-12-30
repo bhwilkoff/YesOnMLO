@@ -126,6 +126,14 @@ a:hover { text-decoration-thickness: 2px; }
   -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 34px), transparent);
   mask-image: linear-gradient(to right, #000 calc(100% - 34px), transparent);
 }
+.site-nav.is-scrolled {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 34px);
+  mask-image: linear-gradient(to right, transparent, #000 34px);
+}
+.site-nav.is-scrolled.is-scrollable {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 34px, #000 calc(100% - 34px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 34px, #000 calc(100% - 34px), transparent);
+}
 .site-nav {
   max-width: 720px; margin: var(--s3) auto 0;
   display: flex; gap: var(--s2); overflow-x: auto;

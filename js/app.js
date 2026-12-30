@@ -394,7 +394,7 @@
     return [
       { ok: PLACE_RE.test(text), label: 'Names a real place', hint: 'a school, a neighborhood, "Littleton" or "Centennial"' },
       { ok: PERSON_RE.test(text), label: 'Has a person in it', hint: 'a teacher, a kid, a neighbor. Someone the reader can picture' },
-      { ok: ASK_RE.test(text), label: 'Makes the ask', hint: 'say “I’m voting yes on 4A,” once' },
+      { ok: ASK_RE.test(text), label: 'Makes the ask', hint: 'say plainly which way you hope they vote, once' },
       { ok: words > 0 && words <= 120, label: 'Readable at a red light', hint: `${words} words. Under 120 gets read. Longer is fine for email or Nextdoor` },
     ];
   }
@@ -944,7 +944,7 @@
       ],
       desktopNote: 'If no mail app opens, your words are copied. Paste them into Gmail or whatever you use.',
       mode: 'url', scheme: true, limit: 1500,
-      url: (text) => `mailto:?subject=${encodeURIComponent('Why I’m voting yes on 4A')}&body=${encodeURIComponent(text + '\n\n' + SITE_URL)}`,
+      url: (text) => `mailto:?subject=${encodeURIComponent('My story about 4A')}&body=${encodeURIComponent(text + '\n\n' + SITE_URL)}`,
       button: 'Open a draft',
     },
     {
@@ -1174,10 +1174,10 @@
         if (includeCard() && canShareFiles) {
           const blob = await cardBlob();
           const file = new File([blob], 'lps-story-card.png', { type: 'image/png' });
-          const payload = { title: 'Why I’m voting yes on 4A', text: text + '\n' + SITE_URL, files: [file] };
+          const payload = { title: 'My story about 4A', text: text + '\n' + SITE_URL, files: [file] };
           await navigator.share(navigator.canShare(payload) ? payload : { title: payload.title, text, url: SITE_URL });
         } else {
-          await navigator.share({ title: 'Why I’m voting yes on 4A', text, url: SITE_URL });
+          await navigator.share({ title: 'My story about 4A', text, url: SITE_URL });
         }
         markSent('native');
       } catch {
@@ -1437,7 +1437,7 @@
       Assessment rate (7.05% for 2026): <a href="${SOURCES[tc.residentialAssessmentRate.sourceId].url}" target="_blank" rel="noopener">${escHtml(SOURCES[tc.residentialAssessmentRate.sourceId].label)}</a>.
       The district's estimate, "approximately $25 annually for every $100,000 of home value":
       <a href="${SOURCES[tc.perHundredK.sourceId].url}" target="_blank" rel="noopener">${escHtml(SOURCES[tc.perHundredK.sourceId].label)}</a>.
-      The mill figure here (${tc.estimatedMills.value}) is derived from those two numbers; the certified ballot language ${tc.estimatedMills.verified ? 'confirmed it' : 'will set the final figure'}.
+      The mill figure here (${tc.estimatedMills.value}) is derived from those two numbers; the county’s certified figure is the one that counts.
       The formula is the county assessor's: home value &times; assessment rate &times; mills &divide; 1,000.`;
 
     ['calc-home-value', 'calc-mills', 'calc-rate'].forEach((id) => {
@@ -2040,13 +2040,14 @@
   function trackNavOverflow() {
     const nav = document.querySelector('.site-nav');
     if (!nav) return;
-    const update = () => nav.classList.toggle('is-scrollable', nav.scrollWidth > nav.clientWidth + 1);
+    // Fade whichever side has tabs off the edge.
+    const update = () => {
+      nav.classList.toggle('is-scrolled', nav.scrollLeft > 1);
+      nav.classList.toggle('is-scrollable', nav.scrollLeft + nav.clientWidth < nav.scrollWidth - 1);
+    };
     update();
     window.addEventListener('resize', update, { passive: true });
-    nav.addEventListener('scroll', () => {
-      nav.classList.toggle('is-scrollable',
-        nav.scrollWidth > nav.clientWidth + 1 && nav.scrollLeft + nav.clientWidth < nav.scrollWidth - 1);
-    }, { passive: true });
+    nav.addEventListener('scroll', update, { passive: true });
   }
 
   function init() {
