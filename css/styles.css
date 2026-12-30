@@ -325,9 +325,10 @@ a:hover { text-decoration-thickness: 2px; }
 .calc-step-label { color: var(--ink-soft); }
 .calc-step-math { font-size: 0.8rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .calc-step-value { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.calc-result { padding-top: var(--s4); }
+.calc-result { padding-top: var(--s4); flex-wrap: wrap; row-gap: var(--s2); }
 .calc-result .calc-step-value {
   font-family: var(--serif); font-size: 1.6rem; color: var(--ink);
+  font-variant-numeric: normal; /* Lora's tabular figures spread the words apart */
   background: linear-gradient(to top, var(--hl-wash) 0 40%, transparent 40%);
   padding: 0 4px;
 }
@@ -348,7 +349,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* ---- Footer ---- */
 .site-footer {
-  flex-shrink: 0; padding: var(--s4);
+  padding: var(--s4);
   border-top: 1px solid var(--hairline); background: var(--paper);
 }
 .footer-line {

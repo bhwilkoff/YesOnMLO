@@ -79,6 +79,16 @@
     }
     document.title = VIEW_TITLES[name];
     $('main-content').scrollTop = 0;
+    showActiveTab();
+  }
+
+  /* On a phone the tabs scroll sideways; the open one is never off the edge. */
+  function showActiveTab() {
+    const nav = document.querySelector('.site-nav');
+    const tab = nav && nav.querySelector('.active');
+    if (!tab) return;
+    const n = nav.getBoundingClientRect(), t = tab.getBoundingClientRect();
+    if (t.left < n.left || t.right > n.right) nav.scrollLeft += t.left - n.left - (n.width - t.width) / 2;
   }
 
   document.addEventListener('click', (e) => {
@@ -1426,7 +1436,7 @@
       Assessment rate (7.05% for 2026): <a href="${SOURCES[tc.residentialAssessmentRate.sourceId].url}" target="_blank" rel="noopener">${escHtml(SOURCES[tc.residentialAssessmentRate.sourceId].label)}</a>.
       The district's estimate, "approximately $25 annually for every $100,000 of home value":
       <a href="${SOURCES[tc.perHundredK.sourceId].url}" target="_blank" rel="noopener">${escHtml(SOURCES[tc.perHundredK.sourceId].label)}</a>.
-      The mill figure here (${tc.estimatedMills.value}) is derived from those two numbers; the certified ballot language will set the final figure.
+      The mill figure here (${tc.estimatedMills.value}) is derived from those two numbers; the certified ballot language ${tc.estimatedMills.verified ? 'confirmed it' : 'will set the final figure'}.
       The formula is the county assessor's: home value &times; assessment rate &times; mills &divide; 1,000.`;
 
     ['calc-home-value', 'calc-mills', 'calc-rate'].forEach((id) => {
