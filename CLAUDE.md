@@ -405,7 +405,7 @@ shipped platforms — see the vendored skills for depth):
 
 ## Android app
 
-**Stack**: Kotlin 2.1.21 + Jetpack Compose + Material 3 / **Material
+**Stack**: Kotlin 2.4.20 + Jetpack Compose + Material 3 / **Material
 3 Expressive**. `minSdk = 29` (Android 10), `targetSdk = 36`
 (Android 16). Hilt + Ktor + Coil 3 + Navigation 3 + Room + DataStore.
 No XML, no AppCompat, no legacy ActionBar — **Compose-only**.
