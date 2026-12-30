@@ -17,6 +17,30 @@ For: learn what this was and take the toolkit for another election
 | Get the toolkit | someone running a school campaign | use these tools for their own election | some visits | |
 | The steps | someone telling their own story | see how to begin | some visits | |
 
+## Share studio
+
+Files: index.html, js/app.js, css/styles.css
+Views: view studio
+From: Share studio
+For: turn one person's own reason into something they can post
+
+| Element | Who | Came to | How often | Owner |
+| --- | --- | --- | --- | --- |
+| Who's telling this story | a neighbor with something to say and no first sentence | get a line to begin from | most visits | |
+| I'll just write my own | someone who already knows what to say | go straight to typing | some visits | |
+| The four steps | someone coming back to finish | return to where they were | some visits | |
+
+## Profile frame
+
+Files: index.html, js/app.js, css/styles.css
+Views: view frame
+From: Profile frame
+For: put the measure on a profile picture and save it
+
+| Element | Who | Came to | How often | Owner |
+| --- | --- | --- | --- | --- |
+| Choose a photo | a supporter who does not want to write a post | show where they stand on their own face | most visits | |
+
 ## The cost
 
 Files: index.html, js/app.js, css/styles.css
