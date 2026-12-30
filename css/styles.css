@@ -479,7 +479,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* ---- Step 4: honest fit + the always-there fallback ---- */
 .target-actions { display: flex; flex-wrap: wrap; gap: var(--s3); align-items: center; }
-.target-actions .btn { text-decoration: none; }
+a.btn { text-decoration: none; }
 .fit-line { font-size: 0.88rem; margin-bottom: var(--s3); color: var(--ink-soft); }
 .fit-ok { color: var(--green-deep); }
 .fit-over { color: var(--estimate); font-weight: 600; }
