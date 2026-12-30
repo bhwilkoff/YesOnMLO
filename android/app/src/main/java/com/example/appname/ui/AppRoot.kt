@@ -53,7 +53,7 @@ fun AppRoot() {
             topBar = {
                 CenterAlignedTopAppBar(
                     title = { Text("App Name") },
-                    colors = TopAppBarDefaults.centerAlignedTopAppBarColors(),
+                    colors = TopAppBarDefaults.topAppBarColors(),
                 )
             },
         ) { padding ->
