@@ -32,15 +32,11 @@
   },
   "view cost": {
    "web": {},
-   "expect": "What a yes vote costs your household"
+   "expect": "What 4A costs your household"
   },
   "view playbook": {
    "web": {},
    "expect": "How we show up, network by network"
-  },
-  "page cast": {
-   "web": {},
-   "expect": "Yes on 4A"
   }
  },
  "cannot": {},

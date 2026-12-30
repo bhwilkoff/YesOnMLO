@@ -124,5 +124,5 @@ campaign. Replace them with your own.
 ---
 
 *Scaffolded from a multi-platform app template; the `apple/`,
-`android/`, `windows/`, `tv/` directories and DECISIONS 001–052 are
+`android/`, `windows/` directories and DECISIONS 001–052 are
 template reference and receive no campaign work.*

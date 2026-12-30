@@ -163,13 +163,6 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: 0.78rem; font-weight: 700; text-transform: uppercase;
   letter-spacing: 0.12em; color: var(--green-deep); margin-bottom: var(--s3);
 }
-.outcome-note {
-  margin-top: var(--s6);
-  padding: var(--s4);
-  border-left: 4px solid var(--green);
-  background: var(--paper-raised);
-}
-.outcome-headline { font-weight: 700; margin-bottom: var(--s2); }
 .hero { padding-top: var(--s6); }
 .hero-title, .view-heading {
   font-family: var(--serif); font-weight: 700; color: var(--ink);
@@ -204,16 +197,6 @@ a:hover { text-decoration-thickness: 2px; }
   content: "\2605"; position: absolute; left: 0; top: 0.05em;
   color: var(--green); font-size: 0.9em;
 }
-
-/* ---- Steps (home) ---- */
-.steps { display: grid; gap: var(--s6); margin-bottom: var(--s6); }
-.step { display: flex; gap: var(--s4); align-items: flex-start; }
-.step-num {
-  font-family: var(--serif); font-size: 2.4rem; font-weight: 700; line-height: 1;
-  color: var(--green); flex-shrink: 0; min-width: 1.2em;
-}
-.step-title { font-weight: 700; margin-bottom: var(--s1); }
-.step-body { color: var(--ink-soft); margin-bottom: var(--s2); max-width: 52ch; }
 
 /* ---- Buttons & links ---- */
 .btn {

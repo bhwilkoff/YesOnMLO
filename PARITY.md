@@ -18,8 +18,8 @@ at once, so verify each still builds.
 
 Extended surfaces, added as COLUMNS when adopted (each is a form factor
 of an existing build, not a new codebase — Decision 028): **Android TV /
-Fire TV** (the Android app's TV form factor) and **Web-TV** (webOS /
-Tizen / Cast, the web app's additive TV layer). **Windows** (Decision
+Fire TV** (the Android app's TV form factor). The template's web-TV layer
+and Cast receiver were never used here and are removed (Decision 064). **Windows** (Decision
 029) is an optional sixth full platform with its own column and its own
 authoritative parity doc (`docs/windows/` pattern: a WINDOWS-PARITY.md
 mirroring this file's rows). A feature that ships on phone/desktop but

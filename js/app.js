@@ -137,9 +137,9 @@
     if (!o) return;
     const el = $('outcome-note');
     el.innerHTML = `
-      <p class="outcome-headline">${escHtml(o.headline)}</p>
-      <p>${escHtml(o.body)} ${srcLink(o.sourceId)}
-        <a href="${o.repoUrl}" target="_blank" rel="noopener">Get the toolkit</a></p>`;
+      <h1 class="hero-title">${escHtml(o.headline)}</h1>
+      <p class="hero-lede">${escHtml(o.body)} ${srcLink(o.sourceId)}</p>
+      <p class="cta-row"><a class="btn" href="${o.repoUrl}" target="_blank" rel="noopener">Get the toolkit</a></p>`;
     el.hidden = false;
   }
 
@@ -183,6 +183,8 @@
     const upcoming = upcomingCampaignMeetings();
     if (!upcoming.length) { list.innerHTML = ''; return; }
     list.innerHTML = `
+      <h2 class="section-title">${escHtml(cm.heading)}</h2>
+      <p class="body">${escHtml(cm.intro)}</p>
       <ul class="forum-list">${upcoming.map((s) => `
         <li class="forum-row">
           <div class="forum-when">
@@ -202,11 +204,10 @@
     if (!list) return;
     const upcoming = upcomingForums();
     const src = srcLink(CAMPAIGN.forums.sourceId);
-    if (!upcoming.length) {
-      list.innerHTML = `<p class="body">The district's forums are over. What they covered is still on the Dollars and Sense page.</p>${src}`;
-      return;
-    }
+    if (!upcoming.length) { list.innerHTML = ''; return; }
     list.innerHTML = `
+      <h2 class="section-title">${escHtml(CAMPAIGN.forums.heading)}</h2>
+      <p class="body">${escHtml(CAMPAIGN.forums.intro)}</p>
       <ul class="forum-list">${upcoming.map((s) => `
         <li class="forum-row">
           <div class="forum-when">
@@ -548,7 +549,7 @@
     const ctx = canvas.getContext('2d');
     const look = CARD_LOOKS[cardState.look] || CARD_LOOKS.paper;
     const type = CARD_TYPES[cardState.type] || CARD_TYPES.serif;
-    const text = $('card-text').value.trim() || 'I’m voting yes on 4A, the LPS mill levy override.';
+    const text = $('card-text').value.trim() || '4A, the LPS mill levy override, passed.';
     const sign = cardState.sign.trim();
     const photo = cardState.source === 'photo' && cardPhoto;
     const onShade = photo && cardState.overlay === 'shade';
@@ -1449,8 +1450,7 @@
     $('calc-share').addEventListener('click', () => {
       const { monthly } = calcNumbers();
       setDraft(
-        `I did the math for our house. 4A, the LPS mill levy override, works out to about ${fmtUSD(monthly, 2)} a month for us. ` +
-        `For that, teachers get a raise instead of a freeze, the furlough day comes off the calendar, and every dollar stays in LPS schools. I’m voting yes.`
+        `I did the math for our house. 4A, the LPS mill levy override, works out to about ${fmtUSD(monthly, 2)} a month for us.`
       );
       cardTextTouched = false;
       showView('studio');

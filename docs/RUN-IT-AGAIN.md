@@ -95,7 +95,7 @@ someone is persuaded is the wrong moment to land them on a tool for volunteers.
 
 ## 5. What you can drop
 
-`android/`, `apple/`, `windows/`, `tv/`, `cast/`, `tv.js`, `tv.css`, and the
+`android/`, `apple/`, `windows/`, and the
 store and TV docs came from the project template and were never used. A campaign
 travels by links, not app installs. Delete them if you like. Nothing on the site
 depends on them.
