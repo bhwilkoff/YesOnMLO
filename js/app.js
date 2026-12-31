@@ -1812,6 +1812,7 @@
     if (status) status.textContent = '';
     $('frame-studio').hidden = false;
     $('frame-picker').classList.add('has-photo');
+    $('frame-picker').querySelector('.btn').classList.add('btn-quiet');   // Save the picture is the main action now
     try {
       await frameBadges();
     } catch {
@@ -2006,6 +2007,7 @@
       $('frame-next').hidden = true;
       $('frame-file').value = '';
       picker.classList.remove('has-photo');
+      picker.querySelector('.btn').classList.remove('btn-quiet');
     });
   }
 

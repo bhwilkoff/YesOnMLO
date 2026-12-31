@@ -173,7 +173,7 @@
               </div>
             </div>
             <div class="card-actions">
-              <button class="btn" id="card-download">Save the card</button>
+              <button class="btn btn-quiet" id="card-download">Save the card</button>
               <button class="btn btn-quiet" id="card-share" hidden>Send the card to an app&hellip;</button>
             </div>
           </div>
@@ -234,8 +234,8 @@
           <label class="btn" for="frame-file">Choose a photo</label>
           <input type="file" id="frame-file" accept="image/*" class="sr-only">
           <p class="fine" id="frame-hint">
-            <span class="touch-only">On a phone this opens your camera roll.</span>
-            <span class="mouse-only">On a computer you can
+            <span class="touch-only">This opens your camera roll.</span>
+            <span class="mouse-only">You can
             drag a photo here instead. Or copy the profile picture you use
             now and paste it: <kbd>&#8984;V</kbd> / <kbd>Ctrl&nbsp;V</kbd>.</span>
           </p>
@@ -267,14 +267,13 @@
             </div>
 
             <div class="frame-group">
-              <label class="field-label" for="frame-zoom">Your photo</label>
+              <label class="field-label" for="frame-zoom">Zoom</label>
               <input type="range" id="frame-zoom" class="frame-range" min="100" max="300" value="100"
                      aria-label="Zoom">
               <div class="frame-photo-actions">
                 <button type="button" class="btn btn-quiet btn-small" id="frame-rotate">Rotate</button>
                 <button type="button" class="btn btn-quiet btn-small" id="frame-recenter">Recenter</button>
               </div>
-              <p class="fine">Drag the badge to put it where it covers nothing. Drag anywhere else to move the photo. Pinch or scroll to zoom.</p>
             </div>
 
             <div class="frame-group">

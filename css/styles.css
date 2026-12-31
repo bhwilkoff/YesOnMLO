@@ -266,6 +266,7 @@ a:hover { text-decoration-thickness: 2px; }
 .draft-box:focus { outline: 2px solid var(--green); outline-offset: 1px; border-color: var(--green); }
 /* The whole line shows on a phone, where it wraps past two rows. */
 #card-text { field-sizing: content; min-height: 5.6rem; }
+#card-text, #card-sign { padding: 12px 14px; background: var(--paper-raised); font-size: 1.02rem; }
 .draft-meta { font-size: 0.82rem; color: var(--ink-soft); margin-top: var(--s2); }
 
 .fact-row {
@@ -284,10 +285,6 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* ---- Card maker ---- */
 .card-maker { max-width: var(--measure); }
-.card-controls {
-  display: flex; flex-wrap: wrap; gap: var(--s3); align-items: end;
-  margin: var(--s4) 0;
-}
 .select {
   padding: 10px 12px; border: 1px solid var(--hairline); border-radius: 6px;
   background: var(--paper-raised); font-size: 0.95rem;
