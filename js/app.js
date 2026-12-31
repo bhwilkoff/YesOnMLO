@@ -138,8 +138,9 @@
     const el = $('outcome-note');
     el.innerHTML = `
       <h1 class="hero-title">${escHtml(hero.headline)}</h1>
-      <p class="hero-lede">${escHtml(hero.body)}${o ? ` ${srcLink(o.sourceId)}` : ''}</p>
-      ${o ? `<p class="cta-row"><a class="btn btn-quiet" href="${o.repoUrl}" target="_blank" rel="noopener">Get the toolkit</a></p>` : ''}`;
+      <p class="hero-lede">${escHtml(hero.body)}</p>
+      ${o ? srcLink(o.sourceId) : ''}
+      ${o ? `<p class="cta-row"><a class="btn" href="${o.repoUrl}" target="_blank" rel="noopener">Get the toolkit</a></p>` : ''}`;
     el.hidden = false;
   }
 
@@ -303,7 +304,7 @@
     const quick = $('voice-forum');
     if (quick && next) {
       quick.hidden = false;
-      quick.innerHTML = `No story yet? Invite someone to the district's next forum,
+      quick.innerHTML = `No story yet? Invite someone to the district’s next forum,
         <button class="link-btn-inline" data-forum="${next.i}">${escHtml(fmtDayShort(next.when))} at ${escHtml(next.place)}</button>.
         Come with me counts.`;
     }
@@ -1415,7 +1416,7 @@
         <div class="calc-step-value">${fmtUSD(annual, 0)} / year</div>
       </div>
       <div class="calc-step calc-result">
-        <div class="calc-step-label">For your household, that's about</div>
+        <div class="calc-step-label">For your household, that’s about</div>
         <div class="calc-step-value">${fmtUSD(monthly, 2)} a month</div>
       </div>`;
   }
@@ -1427,18 +1428,19 @@
     $('calc-rate').value = (tc.residentialAssessmentRate.value * 100).toFixed(2);
 
     const unverified = !tc.estimatedMills.verified || !tc.residentialAssessmentRate.verified;
+    $('calc-est-note').classList.toggle('is-unverified', unverified);
     $('calc-est-note').textContent = unverified
       ? 'The assessment rate and the $25-per-$100,000 estimate are the state’s and the district’s own published figures. The mill number is derived from them. It stays an estimate until the county certifies the ballot language this fall, and this page gets updated when that happens.'
       : 'Figures come from published official rates and the district’s estimate.';
 
     const ex = tc.districtExample;
     $('calc-sources').innerHTML = `
-      The calculator opens on the district's own example, a ${fmtUSD(ex.homeValue)} home at "${escHtml(ex.monthlyText)}," so you can check their arithmetic before your own (<a href="${SOURCES[ex.sourceId].url}" target="_blank" rel="noopener">${escHtml(SOURCES[ex.sourceId].label)}</a>).
+      The calculator opens on the district’s own example, a ${fmtUSD(ex.homeValue)} home at “${escHtml(ex.monthlyText)},” so you can check their arithmetic before your own (<a href="${SOURCES[ex.sourceId].url}" target="_blank" rel="noopener">${escHtml(SOURCES[ex.sourceId].label)}</a>).
       Assessment rate (7.05% for 2026): <a href="${SOURCES[tc.residentialAssessmentRate.sourceId].url}" target="_blank" rel="noopener">${escHtml(SOURCES[tc.residentialAssessmentRate.sourceId].label)}</a>.
-      The district's estimate, "approximately $25 annually for every $100,000 of home value":
+      The district’s estimate, “approximately $25 annually for every $100,000 of home value”:
       <a href="${SOURCES[tc.perHundredK.sourceId].url}" target="_blank" rel="noopener">${escHtml(SOURCES[tc.perHundredK.sourceId].label)}</a>.
       The mill figure here (${tc.estimatedMills.value}) is derived from those two numbers; the county’s certified figure is the one that counts.
-      The formula is the county assessor's: home value &times; assessment rate &times; mills &divide; 1,000.`;
+      The formula is the county assessor’s: home value &times; assessment rate &times; mills &divide; 1,000.`;
 
     ['calc-home-value', 'calc-mills', 'calc-rate'].forEach((id) => {
       $(id).addEventListener('input', renderCalculator);
@@ -2020,16 +2022,10 @@
 
   function renderSources() {
     const seen = new Set();
-    const m = CAMPAIGN.measure;
-    const mSrc = SOURCES[m.sourceId];
     $('sources-list').innerHTML = `<ul class="sources-list">` +
       Object.values(SOURCES).filter((s) => !seen.has(s.url) && seen.add(s.url)).map((s) =>
         `<li><a href="${s.url}" target="_blank" rel="noopener">${escHtml(s.label)}</a></li>`).join('') +
-      `</ul>` +
-      // The ballot letter is the one fact on this site with no public
-      // link yet. Say so plainly rather than let it pass as sourced.
-      `<p class="estimate-note">${escHtml(m.formal)}: ${escHtml(m.sourceNote)}
-        <a href="${mSrc.url}" target="_blank" rel="noopener">${escHtml(mSrc.label)}</a>.</p>`;
+      `</ul>`;
   }
 
   /* ================================================================

@@ -16,6 +16,8 @@
 ================================================================ */
 
 :root {
+  color-scheme: light dark;     /* the browser's own boxes and carets follow the theme */
+
   /* Brand — chrome only */
   --green: #90CA65;             /* logo green: highlighter, accents */
   --green-deep: #4E7B2C;        /* accessible green: links */
@@ -232,11 +234,13 @@ a:hover { text-decoration-thickness: 2px; }
   text-underline-offset: 2px; font-size: inherit;
 }
 .cta-row { margin: var(--s6) 0; }
+/* The source belongs to the sentence above it, not to the button below. */
+.hero-lede:has(+ .src-link) { margin-bottom: var(--s2); }
 
 /* ---- Ballot summary (home) ---- */
 .ballot-item { max-width: var(--measure); margin-bottom: var(--s4); }
 .ballot-item p { margin-bottom: var(--s1); }
-.src-link { font-size: 0.82rem; color: var(--ink-soft); }
+.src-link { display: block; font-size: 0.82rem; line-height: 1.5; color: var(--ink-soft); }
 .src-link a { color: var(--ink-soft); }
 .src-link a:hover { color: var(--green-deep); }
 
@@ -260,6 +264,8 @@ a:hover { text-decoration-thickness: 2px; }
   resize: vertical;
 }
 .draft-box:focus { outline: 2px solid var(--green); outline-offset: 1px; border-color: var(--green); }
+/* The whole line shows on a phone, where it wraps past two rows. */
+#card-text { field-sizing: content; min-height: 5.6rem; }
 .draft-meta { font-size: 0.82rem; color: var(--ink-soft); margin-top: var(--s2); }
 
 .fact-row {
@@ -323,7 +329,9 @@ a:hover { text-decoration-thickness: 2px; }
   background: linear-gradient(to top, var(--hl-wash) 0 40%, transparent 40%);
   padding: 0 4px;
 }
-.estimate-note { font-size: 0.88rem; color: var(--estimate); font-weight: 600; margin-bottom: var(--s3); max-width: var(--measure); }
+.estimate-note { font-size: 0.88rem; color: var(--ink-soft); margin-bottom: var(--s3); max-width: var(--measure); }
+/* Only a figure nobody has verified wears the estimate color (Decision 054). */
+.estimate-note.is-unverified { color: var(--estimate); font-weight: 600; }
 .calc-details summary { cursor: pointer; font-weight: 700; font-size: 0.9rem; color: var(--green-deep); margin-bottom: var(--s3); }
 
 /* ---- Playbook ---- */
@@ -428,7 +436,7 @@ a:hover { text-decoration-thickness: 2px; }
 .target-tile.selected { border-color: var(--green); background: var(--hl-wash); }
 .target-tile.sent { border-color: var(--green); }
 .target-tile-name { display: block; font-weight: 700; font-size: 0.95rem; color: var(--ink); }
-.target-tile-role { font-size: 0.78rem; color: var(--ink-soft); }
+.target-tile-role { display: block; font-size: 0.78rem; line-height: 1.4; margin-top: 2px; color: var(--ink-soft); }
 .target-tile.sent .target-tile-name::after { content: " \2713"; color: var(--green-deep); }
 
 .target-detail {
@@ -526,6 +534,8 @@ a.btn { text-decoration: none; }
 @media (min-width: 560px) { .draft-review { grid-template-columns: 1fr auto; align-items: start; } }
 .draft-review-card { display: grid; gap: var(--s2); justify-items: start; }
 .review-card-img { width: 120px; height: auto; border: 1px solid var(--hairline); border-radius: 4px; }
+.draft-review .link-btn-inline { font-size: 0.88rem; }
+.review-card-toggle input { accent-color: var(--green-deep); width: 18px; height: 18px; }
 .review-card-toggle { font-size: 0.85rem; font-weight: 600; display: flex; gap: 6px; align-items: center; cursor: pointer; }
 .card-send-row { margin-top: var(--s3); }
 .card-send-row .fine { margin-top: var(--s2); margin-bottom: 0; }
@@ -550,6 +560,15 @@ a.btn { text-decoration: none; }
 .frame-picker .fine { margin-inline: auto; }
 .frame-picker.has-photo { padding: var(--s4); }
 .frame-picker .fine { margin-top: var(--s3); }
+/* The empty status line still held its margins, so the box sat bottom-heavy. */
+.frame-picker .fine:last-child, .frame-picker .fine:has(+ .fine:empty) { margin-bottom: 0; }
+.frame-picker .fine:empty { margin-top: 0; }
+/* Dragging and Ctrl V are for a mouse and keys; the camera roll is for a phone. */
+.mouse-only { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .touch-only { display: none; }
+  .mouse-only { display: inline; }
+}
 .frame-picker kbd {
   font: inherit; background: var(--surface, var(--paper-raised));
   border: 1px solid var(--hairline); border-radius: 4px; padding: 0 4px;
@@ -612,3 +631,10 @@ a.btn { text-decoration: none; }
 .frame-photo-actions { display: flex; gap: var(--s2); margin-top: var(--s3); }
 .frame-controls .helper-details { margin-top: var(--s2); }
 .frame-controls .helper-details .check-row { margin-top: var(--s2); }
+
+/* ---- A finger needs 44px; the look stays the same for a mouse ---- */
+@media (pointer: coarse) {
+  .seg-btn, .fact-add, .btn-small { min-height: 44px; }
+  .link-btn { min-height: 44px; }
+  .check-row, .review-card-toggle { min-height: 44px; }
+}
