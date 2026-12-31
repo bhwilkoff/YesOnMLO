@@ -560,11 +560,10 @@ a.btn { text-decoration: none; }
 /* The empty status line still held its margins, so the box sat bottom-heavy. */
 .frame-picker .fine:last-child, .frame-picker .fine:has(+ .fine:empty) { margin-bottom: 0; }
 .frame-picker .fine:empty { margin-top: 0; }
-/* Dragging and Ctrl V are for a mouse and keys; the camera roll is for a phone. */
+/* Dragging and Ctrl V are for a mouse and keys. */
 .mouse-only { display: none; }
 @media (hover: hover) and (pointer: fine) {
-  .touch-only { display: none; }
-  .mouse-only { display: inline; }
+  .mouse-only { display: revert; }
 }
 .frame-picker kbd {
   font: inherit; background: var(--surface, var(--paper-raised));
@@ -632,6 +631,6 @@ a.btn { text-decoration: none; }
 /* ---- A finger needs 44px; the look stays the same for a mouse ---- */
 @media (pointer: coarse) {
   .seg-btn, .fact-add, .btn-small { min-height: 44px; }
-  .link-btn { min-height: 44px; }
+  .link-btn, .draft-review .link-btn-inline { min-height: 44px; }
   .check-row, .review-card-toggle { min-height: 44px; }
 }
