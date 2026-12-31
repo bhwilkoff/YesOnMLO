@@ -17,18 +17,18 @@
  */
 const SOURCES = {
   lpsPressRelease: {
-    label: 'LPS: "Board Approves $10M Mill Levy Override Measure" (Aug 14, 2026)',
+    label: 'LPS: “Board Approves $10M Mill Levy Override Measure” (Aug 14, 2026)',
     url: 'https://www.littletonpublicschools.net/article/3075947',
   },
   lpsDeficitLetter: {
-    label: 'LPS Superintendent\'s budget letter (May 29, 2026)',
+    label: 'LPS Superintendent’s budget letter (May 29, 2026)',
     url: 'https://www.littletonpublicschools.net/article/2950007',
   },
   // Re-read in a browser 2026-09-02: carries the forum schedule, the
   // $600,000-home example, the March 19, 2027 furlough date, the cut
   // breakdown, and "32 consecutive years" for GFOA.
   lpsDollarsAndSense: {
-    label: 'LPS "Dollars and Sense" budget page (read Sept 2, 2026)',
+    label: 'LPS “Dollars and Sense” budget page (read Sept 2, 2026)',
     url: 'https://www.littletonpublicschools.net/page/dollars-and-sense/',
   },
   cflpsHome: {
@@ -46,7 +46,7 @@ const SOURCES = {
   // LPS's own budget page now says 32 (read 2026-09-02) — the district
   // is the source for its own award count, so 32 is the figure we use.
   lpsGfoa32: {
-    label: 'LPS "Dollars and Sense": GFOA award, 32 consecutive years',
+    label: 'LPS “Dollars and Sense”: GFOA award, 32 consecutive years',
     url: 'https://www.littletonpublicschools.net/page/dollars-and-sense/',
   },
   littletonIndependent: {
@@ -113,9 +113,7 @@ const CAMPAIGN = {
    * Facebook does not know what 4A is until we say so.
    *
    * Provenance: the letter was assigned at ballot certification and
-   * reported by the campaign on 2026-09-08. Arapahoe County has not
-   * posted certified ballot content yet; when it does, point
-   * `sourceId` at that page and drop `sourceNote`.
+   * reported by the campaign on 2026-09-08. It passed on November 3.
    */
   measure: {
     label: '4A',
@@ -123,7 +121,6 @@ const CAMPAIGN = {
     campaignName: 'Yes on 4A',
     gloss: 'the LPS mill levy override',
     sourceId: 'arapahoeVotes',
-    sourceNote: 'Ballot Issue 4A was certified for the November 2026 ballot.',
   },
 
   /*
@@ -136,7 +133,7 @@ const CAMPAIGN = {
       sourceId: 'lpsDollarsAndSense',
     },
     {
-      text: 'The district said the ongoing funding would go to keeping teacher pay competitive (a 2% average raise), cancelling the furlough day, targeted math and reading staffing, career-readiness programs, and student safety and mental-health staff. The district said 100% of the money would stay local. It estimated the cost at about $25 a year per $100,000 of home value. Its example was a $600,000 home at less than $13 a month.',
+      text: 'The district said the ongoing funding would go to keeping teacher pay competitive (a 2% average raise), canceling the furlough day, targeted math and reading staffing, career-readiness programs, and student safety and mental-health staff. The district said 100% of the money would stay local. It estimated the cost at about $25 a year per $100,000 of home value. Its example was a $600,000 home at less than $13 a month.',
       sourceId: 'lpsDollarsAndSense',
     },
     {

@@ -67,9 +67,9 @@
         <h2 class="section-title">What the money is for</h2>
         <div id="ballot-summary"></div>
         <p class="fine">
-          The district's budget pages are at
+          The district’s budget pages are at
           <a href="https://www.littletonpublicschools.net/page/dollars-and-sense/" target="_blank" rel="noopener">Dollars and Sense</a>.
-          The campaign's FAQ is at
+          The campaign’s FAQ is at
           <a href="https://citizensforlps.org" target="_blank" rel="noopener">citizensforlps.org</a>.
           Every number on this site links to where it came from. The full
           list is under
@@ -93,28 +93,28 @@
 
         <!-- STEP 1 — pick a voice, get a prompt -->
         <div class="wstep" id="wstep-1">
-          <h2 class="wstep-title">Who's telling this story?</h2>
+          <h2 class="wstep-title">Who’s telling this story?</h2>
           <p class="body">
             You do not have to explain school finance. The post that
             reaches a neighbor is the one only you could have written.
-            So start with who you are. We'll offer a first line.
+            So start with who you are. We’ll offer a first line.
           </p>
           <div class="voice-grid" id="voice-grid"></div>
           <div id="voice-prompts" class="voice-prompts"></div>
           <p class="fine voice-forum" id="voice-forum" hidden></p>
           <div class="wstep-nav">
             <span></span>
-            <button class="link-btn" data-wstep="2">I'll just write my own &rarr;</button>
+            <button class="link-btn" data-wstep="2">I’ll just write my own &rarr;</button>
           </div>
         </div>
 
         <!-- STEP 2 — the draft -->
         <div class="wstep" id="wstep-2" hidden>
-          <h2 class="wstep-title">Say it the way you'd say it at pickup</h2>
+          <h2 class="wstep-title">Say it the way you’d say it at pickup</h2>
           <p class="draft-notice" id="draft-notice" hidden></p>
           <label class="field-label" for="studio-draft">Your words</label>
           <textarea id="studio-draft" class="draft-box" rows="6"
-            placeholder="Example: When our youngest started at Hopkins, her teacher learned every kid's name by the end of day one. That's the kind of thing the mill levy override protects."></textarea>
+            placeholder="Example: When our youngest started at Hopkins, her teacher learned every kid’s name by the end of day one. That’s the kind of thing the mill levy override protects."></textarea>
           <p class="draft-meta"><span id="draft-count">0</span> characters &middot; <button class="link-btn-inline" id="draft-clear">start over</button></p>
           <div class="story-checks" id="story-checks" hidden aria-live="polite"></div>
 
@@ -128,9 +128,9 @@
             <summary>A few things that help</summary>
             <ul class="star-list">
               <li>Write the way you talk. Read it out loud once before you post it.</li>
-              <li>Name the school. "Field Elementary" is a place. "Our schools" is not.</li>
-              <li>We ended with the ask: "I'm voting yes on 4A, and I hope you will too." Say what 4A is the first time you name it &mdash; "4A, the LPS mill levy override" &mdash; because a neighbor scrolling past has no idea yet.</li>
-              <li>Ask before you name your kid, someone else's kid, or a teacher. Teachers: share on your own time, never from work.</li>
+              <li>Name the school. “Field Elementary” is a place. “Our schools” is not.</li>
+              <li>We ended with the ask: “I’m voting yes on 4A, and I hope you will too.” Say what 4A is the first time you name it &mdash; “4A, the LPS mill levy override” &mdash; because a neighbor scrolling past has no idea yet.</li>
+              <li>Ask before you name your kid, someone else’s kid, or a teacher. Teachers: share on your own time, never from work.</li>
             </ul>
           </details>
 
@@ -156,7 +156,7 @@
             <div class="photo-picker" id="photo-picker" hidden>
               <label class="btn btn-quiet" for="card-photo">Choose a photo</label>
               <input type="file" id="card-photo" accept="image/*" class="sr-only">
-              <p class="fine">The pickup line. The science fair. The kid in the jersey. The photo stays on your device. The card is drawn right here in your browser and nothing is uploaded. Ask before you post someone else's kid.</p>
+              <p class="fine">The pickup line. The science fair. The kid in the jersey. The photo stays on your device. The card is drawn right here in your browser and nothing is uploaded. Ask before you post someone else’s kid.</p>
               <p class="fine" id="photo-status"></p>
             </div>
 
@@ -173,7 +173,7 @@
               </div>
             </div>
             <div class="card-actions">
-              <button class="btn" id="card-download">Save the card</button>
+              <button class="btn btn-quiet" id="card-download">Save the card</button>
               <button class="btn btn-quiet" id="card-share" hidden>Send the card to an app&hellip;</button>
             </div>
           </div>
@@ -188,7 +188,7 @@
           <h2 class="wstep-title">Where are your people?</h2>
           <div class="draft-review">
             <div class="draft-review-words">
-              <p class="draft-review-label">You're sharing:</p>
+              <p class="draft-review-label">You’re sharing:</p>
               <p class="draft-review-text" id="draft-review-text"></p>
               <button class="link-btn-inline" data-wstep="2">edit the words</button>
             </div>
@@ -199,9 +199,9 @@
             </div>
           </div>
           <p class="body">
-            Pick a place and we'll walk you through it. Nothing posts
+            Pick a place and we’ll walk you through it. Nothing posts
             without you. Each one takes about a minute. Every send
-            button also copies your words, so if an app doesn't open
+            button also copies your words, so if an app doesn’t open
             you can open it yourself and paste.
           </p>
           <div class="target-grid" id="target-grid"></div>
@@ -233,8 +233,8 @@
         <div class="frame-picker" id="frame-picker">
           <label class="btn" for="frame-file">Choose a photo</label>
           <input type="file" id="frame-file" accept="image/*" class="sr-only">
-          <p class="fine" id="frame-hint">
-            On a phone this opens your camera roll. On a computer you can
+          <p class="fine mouse-only" id="frame-hint">
+            You can
             drag a photo here instead. Or copy the profile picture you use
             now and paste it: <kbd>&#8984;V</kbd> / <kbd>Ctrl&nbsp;V</kbd>.
           </p>
@@ -266,14 +266,13 @@
             </div>
 
             <div class="frame-group">
-              <label class="field-label" for="frame-zoom">Your photo</label>
+              <label class="field-label" for="frame-zoom">Zoom</label>
               <input type="range" id="frame-zoom" class="frame-range" min="100" max="300" value="100"
                      aria-label="Zoom">
               <div class="frame-photo-actions">
                 <button type="button" class="btn btn-quiet btn-small" id="frame-rotate">Rotate</button>
-                <button type="button" class="btn btn-quiet btn-small" id="frame-recenter">Re-centre</button>
+                <button type="button" class="btn btn-quiet btn-small" id="frame-recenter">Recenter</button>
               </div>
-              <p class="fine">Drag the badge to put it where it covers nothing. Drag anywhere else to move the photo. Pinch or scroll to zoom.</p>
             </div>
 
             <div class="frame-group">
@@ -335,7 +334,7 @@
         </p>
         <div class="calc-card">
           <div class="field-group">
-            <label for="calc-home-value" class="field-label">Your home's market value</label>
+            <label for="calc-home-value" class="field-label">Your home’s market value</label>
             <input type="text" inputmode="numeric" id="calc-home-value" class="field-input" value="650,000" aria-describedby="calc-est-note">
           </div>
           <div id="calc-steps" class="calc-steps" aria-live="polite"></div>
@@ -376,8 +375,8 @@
         <h2 class="section-title">When someone pushes back</h2>
         <ul class="star-list">
           <li>Answer once, kindly, with a source. Then stop. A long argument is what pushes the thread into more feeds.</li>
-          <li>Never speak for the campaign. "As a parent, here's my understanding…" and link to citizensforlps.org.</li>
-          <li>When something false was spreading, we didn't fight it in the comments. A screenshot went to the team, and the team answered it once, and well.</li>
+          <li>Never speak for the campaign. “As a parent, here’s my understanding…” and link to citizensforlps.org.</li>
+          <li>When something false was spreading, we didn’t fight it in the comments. A screenshot went to the team, and the team answered it once, and well.</li>
           <li>Neighbors who disagree are still neighbors. We were asking them for something, and we could be kind about it.</li>
         </ul>
 
@@ -394,10 +393,9 @@
         school district resources.
       </p>
       <p class="footer-line">
-        The campaign's official home is
+        The campaign’s official home is
         <a href="https://citizensforlps.org" target="_blank" rel="noopener">citizensforlps.org</a>.
-        This toolkit is open source —
-        <a href="https://github.com/bhwilkoff/YesOnMLO" target="_blank" rel="noopener">see how it's made</a>.
+        This toolkit is open source: <a href="https://github.com/bhwilkoff/YesOnMLO" target="_blank" rel="noopener">see how it’s made</a>.
       </p>
     </footer>
   </main>
