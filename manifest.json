@@ -1,0 +1,165 @@
+{
+ "pairs": {
+  "view cost|web, 1440 wide": {
+   "build": "web:local",
+   "commit": "35a8712c3a55e7f1a9dd8470e1d9c033121fa449",
+   "file": "p/view-cost-61e192/web-1440-wide.webp",
+   "hash": "19601920160011101d001c481820182018c018c018c00990192018201b201800",
+   "key": "6f3dd5841979a531.d86c3460.c3aa9744.1",
+   "shape": "web, 1440 wide",
+   "size": [
+    1440,
+    900
+   ],
+   "source": "headless Chrome 159.0.8154.112 on Linux",
+   "surface": "view cost",
+   "time": 1798751772.5194502,
+   "words": "Skip to content The storytelling toolkit Start Share studio Profile frame The cost Playbook THE NUMBER What 4A costs your household Property tax math looks complicated until someone shows you the steps. Here they are. Every number links to its source. Every assumption is yours to change. Your home\u2019s market value 1. The county assesses your home $600,000 \u00d7 7.05% assessment rate $42,300 2. The override applies its mills $42,300 \u00d7 3.5 mills \u00f7 1,000 $148 / year For your household, that\u2019s about $12.34 a month Figures come from published official rates and the district\u2019s estimate. Adjust the assumptions The calculator opens on the district\u2019s own example, a $600,000 home at \u201cless than $13 a month,\u201d so you can check their arithmetic before your own (LPS \u201cDollars and Sense\u201d budget page (read Sept 2, 2026)). Assessment rate (7.05% for 2026): Colorado Division of Property Taxation: 2026 residential school assessment rate. The district\u2019s estimate, \u201capproximately $25 annually for every $100,000 of home value\u201d: LPS Superintendent\u2019s budget letter (May 29, 2026). The mill figure here (3.5) is derived from those two numbers; the county\u2019s certified figure is the one that counts. The formula is the county assessor\u2019s: home value \u00d7 assessment rate \u00d7 mills \u00f7 1,000. Put this number in a post \u2192 Made by volunteers who supported 4A, the LPS mill levy override. Nobody paid for this site and it costs nothing to run. It is not published by any campaign committee and was not produced with school district resources. The campaign\u2019s official home is citizensforlps.org. This toolkit is open source: see how it\u2019s made. 600,000 3.5 7.05"
+  },
+  "view cost|web, 375 wide": {
+   "build": "web:local",
+   "commit": "35a8712c3a55e7f1a9dd8470e1d9c033121fa449",
+   "file": "p/view-cost-61e192/web-375-wide.webp",
+   "hash": "84b2b48810888662d6229550c954a4c4d510650162894a094a154a5542815281",
+   "key": "6f3dd5841979a531.d86c3460.c3aa9744.1",
+   "shape": "web, 375 wide",
+   "size": [
+    750,
+    1624
+   ],
+   "source": "headless Chrome 159.0.8154.112 on Linux",
+   "surface": "view cost",
+   "time": 1798751766.1404705,
+   "words": "Skip to content The storytelling toolkit Start Share studio Profile frame The cost Playbook THE NUMBER What 4A costs your household Property tax math looks complicated until someone shows you the steps. Here they are. Every number links to its source. Every assumption is yours to change. Your home\u2019s market value 1. The county assesses your home $600,000 \u00d7 7.05% assessment rate $42,300 2. The override applies its mills $42,300 \u00d7 3.5 mills \u00f7 1,000 $148 / year For your household, that\u2019s about $12.34 a month Figures come from published official rates and the district\u2019s estimate. Adjust the assumptions The calculator opens on the district\u2019s own example, a $600,000 home at \u201cless than $13 a month,\u201d so you can check their arithmetic before your own (LPS \u201cDollars and Sense\u201d budget page (read Sept 2, 2026)). Assessment rate (7.05% for 2026): Colorado Division of Property Taxation: 2026 residential school assessment rate. The district\u2019s estimate, \u201capproximately $25 annually for every $100,000 of home value\u201d: LPS Superintendent\u2019s budget letter (May 29, 2026). The mill figure here (3.5) is derived from those two numbers; the county\u2019s certified figure is the one that counts. The formula is the county assessor\u2019s: home value \u00d7 assessment rate \u00d7 mills \u00f7 1,000. Put this number in a post \u2192 Made by volunteers who supported 4A, the LPS mill levy override. Nobody paid for this site and it costs nothing to run. It is not published by any campaign committee and was not produced with school district resources. The campaign\u2019s official home is citizensforlps.org. This toolkit is open source: see how it\u2019s made. 600,000 3.5 7.05"
+  },
+  "view frame|web, 1440 wide": {
+   "build": "web:local",
+   "commit": "35a8712c3a55e7f1a9dd8470e1d9c033121fa449",
+   "file": "p/view-frame-77031f/web-1440-wide.webp",
+   "hash": "19601820140013101f00190018900320032000c018001800104018801c900040",
+   "key": "a657afe5583cbadd.b4099e04.c3aa9744.1",
+   "shape": "web, 1440 wide",
+   "size": [
+    1440,
+    900
+   ],
+   "source": "headless Chrome 159.0.8154.112 on Linux",
+   "surface": "view frame",
+   "time": 1798751771.2480354,
+   "words": "Skip to content The storytelling toolkit Start Share studio Profile frame The cost Playbook PROFILE FRAME Put 4A on your profile picture Your profile picture is the one thing everyone you know already sees. This puts 4A on it. You get to show you backed it without posting about it. Use the photo you have. Move it, pick a look, save it. Nothing gets uploaded. Choose a photo No account. No upload. No copy kept anywhere. The picture is made in your browser and saved to your device. Made by volunteers who supported 4A, the LPS mill levy override. Nobody paid for this site and it costs nothing to run. It is not published by any campaign committee and was not produced with school district resources. The campaign\u2019s official home is citizensforlps.org. This toolkit is open source: see how it\u2019s made."
+  },
+  "view frame|web, 375 wide": {
+   "build": "web:local",
+   "commit": "35a8712c3a55e7f1a9dd8470e1d9c033121fa449",
+   "file": "p/view-frame-77031f/web-375-wide.webp",
+   "hash": "84b2b48495a4a212aa41a834c8b0c102b088a1901d421d428018800091209228",
+   "key": "a657afe5583cbadd.b4099e04.c3aa9744.1",
+   "shape": "web, 375 wide",
+   "size": [
+    750,
+    1624
+   ],
+   "source": "headless Chrome 159.0.8154.112 on Linux",
+   "surface": "view frame",
+   "time": 1798751764.835209,
+   "words": "Skip to content The storytelling toolkit Start Share studio Profile frame The cost Playbook PROFILE FRAME Put 4A on your profile picture Your profile picture is the one thing everyone you know already sees. This puts 4A on it. You get to show you backed it without posting about it. Use the photo you have. Move it, pick a look, save it. Nothing gets uploaded. Choose a photo No account. No upload. No copy kept anywhere. The picture is made in your browser and saved to your device. Made by volunteers who supported 4A, the LPS mill levy override. Nobody paid for this site and it costs nothing to run. It is not published by any campaign committee and was not produced with school district resources. The campaign\u2019s official home is citizensforlps.org. This toolkit is open source: see how it\u2019s made."
+  },
+  "view home|web, 1440 wide": {
+   "build": "web:local",
+   "commit": "35a8712c3a55e7f1a9dd8470e1d9c033121fa449",
+   "file": "p/view-home-568695/web-1440-wide.webp",
+   "hash": "1960192034001d001b001a881c001c001880190018801a001d1018001c001880",
+   "key": "2b1906e72061600f.50ed66d8.c3aa9744.1",
+   "shape": "web, 1440 wide",
+   "size": [
+    1440,
+    900
+   ],
+   "source": "headless Chrome 159.0.8154.112 on Linux",
+   "surface": "view home",
+   "time": 1798751768.714043,
+   "words": "Skip to content The storytelling toolkit Start Share studio Profile frame The cost Playbook YES ON 4A \u00b7 LITTLETON PUBLIC SCHOOLS \u00b7 NOVEMBER 3, 2026 4A, the LPS mill levy override, passed. Thank you. Littleton Public Schools voters approved it, and the campaign is over. Its storytelling toolkit is free to reuse for your own election. Source: Arapahoe County 2026 general election results Get the toolkit What the money is for 4A was a $10 million mill levy override. On August 13, 2026, the LPS Board of Education voted to place it on the November 2026 ballot. The vote was 5\u20130. The district faced a $10.6 million budget gap and had balanced that year with one-time measures: central-office staffing cuts, operating-budget reductions and restructuring, a wage freeze, and an unpaid furlough day on March 19, 2027. Source: LPS \u201cDollars and Sense\u201d budget page (read Sept 2, 2026) The district said the ongoing funding would go to keeping teacher pay competitive (a 2% average raise), canceling the furlough day, targeted math and reading staffing, career-readiness programs, and student safety and mental-health staff. The district said 100% of the money would stay local. It estimated the cost at about $25 a year per $100,000 of home value. Its example was a $600,000 home at less than $13 a month. Source: LPS \u201cDollars and Sense\u201d budget page (read Sept 2, 2026) A mill levy override is additional local property-tax funding a Colorado community can approve for its own school district. It is collected here and controlled by the school board we elect. 4A was an Arapahoe County coordinated-election ballot issue, not a statewide proposition. Source: Colorado mill levy override law, CRS 22-54-108 The district\u2019s budget pages are at Dollars and Sense. The campaign\u2019s FAQ is at citizensforlps.org. Every number on this site links to where it came from. The full list is under sources. Made by volunteers who supported 4A, the LPS mill levy override. Nobody paid for this site and it costs nothing to run. It is not published by any campaign committee and was not produced with school district resources. The campaign\u2019s official home is citizensforlps.org. This toolkit is open source: see how it\u2019s made."
+  },
+  "view home|web, 375 wide": {
+   "build": "web:local",
+   "commit": "35a8712c3a55e7f1a9dd8470e1d9c033121fa449",
+   "file": "p/view-home-568695/web-375-wide.webp",
+   "hash": "84b2b4849584c932a6c0970896b292509178a008b4c0848086809930975890c4",
+   "key": "2b1906e72061600f.50ed66d8.c3aa9744.1",
+   "shape": "web, 375 wide",
+   "size": [
+    750,
+    1624
+   ],
+   "source": "headless Chrome 159.0.8154.112 on Linux",
+   "surface": "view home",
+   "time": 1798751762.3989277,
+   "words": "Skip to content The storytelling toolkit Start Share studio Profile frame The cost Playbook YES ON 4A \u00b7 LITTLETON PUBLIC SCHOOLS \u00b7 NOVEMBER 3, 2026 4A, the LPS mill levy override, passed. Thank you. Littleton Public Schools voters approved it, and the campaign is over. Its storytelling toolkit is free to reuse for your own election. Source: Arapahoe County 2026 general election results Get the toolkit What the money is for 4A was a $10 million mill levy override. On August 13, 2026, the LPS Board of Education voted to place it on the November 2026 ballot. The vote was 5\u20130. The district faced a $10.6 million budget gap and had balanced that year with one-time measures: central-office staffing cuts, operating-budget reductions and restructuring, a wage freeze, and an unpaid furlough day on March 19, 2027. Source: LPS \u201cDollars and Sense\u201d budget page (read Sept 2, 2026) The district said the ongoing funding would go to keeping teacher pay competitive (a 2% average raise), canceling the furlough day, targeted math and reading staffing, career-readiness programs, and student safety and mental-health staff. The district said 100% of the money would stay local. It estimated the cost at about $25 a year per $100,000 of home value. Its example was a $600,000 home at less than $13 a month. Source: LPS \u201cDollars and Sense\u201d budget page (read Sept 2, 2026) A mill levy override is additional local property-tax funding a Colorado community can approve for its own school district. It is collected here and controlled by the school board we elect. 4A was an Arapahoe County coordinated-election ballot issue, not a statewide proposition. Source: Colorado mill levy override law, CRS 22-54-108 The district\u2019s budget pages are at Dollars and Sense. The campaign\u2019s FAQ is at citizensforlps.org. Every number on this site links to where it came from. The full list is under sources. Made by volunteers who supported 4A, the LPS mill levy override. Nobody paid for this site and it costs nothing to run. It is not published by any campaign committee and was not produced with school district resources. The campaign\u2019s official home is citizensforlps.org. This toolkit is open source: see how it\u2019s made."
+  },
+  "view playbook|web, 1440 wide": {
+   "build": "web:local",
+   "commit": "35a8712c3a55e7f1a9dd8470e1d9c033121fa449",
+   "file": "p/view-playbook-d23bc0/web-1440-wide.webp",
+   "hash": "19601920133011801c0019001020188010001000120010001800104018001900",
+   "key": "89f513c7374330f0.04f192b6.c3aa9744.1",
+   "shape": "web, 1440 wide",
+   "size": [
+    1440,
+    900
+   ],
+   "source": "headless Chrome 159.0.8154.112 on Linux",
+   "surface": "view playbook",
+   "time": 1798751773.8166451,
+   "words": "Skip to content The storytelling toolkit Start Share studio Profile frame The cost Playbook FOR THE TEAM How we showed up, network by network Each platform has its own manners. This is the short version for each one we used. The full plan, week by week, is in the team playbook. We were not on X. FacebookWHERE THE VOTES WERE Local groups matter more than pages. Post your story in the neighborhood and school groups you already belong to, as yourself. Comment early and kindly on other supporters\u2019 posts. The first hour decides how far a post goes. Events and live video reach grandparents. InstagramPARENTS & YOUNGER VOTERS Stories with the link sticker. Reels under a minute, captions on. Use your own photo or the card from the studio. Start an \u201cAdd Yours\u201d sticker: the LPS teacher I still think about. NextdoorNEIGHBORS AND SENIORS. CAREFUL HERE Nextdoor allows civil discussion of a local ballot measure in the main feed and does not allow over-posting about it. So one post per phase, as a resident. Why you back it. Answer questions kindly. Link to citizensforlps.org. Step back. Nobody argues in a Nextdoor thread. Repeats break the guidelines and cost goodwill. LinkedInCOLLEAGUES & LOCAL PROFESSIONALS A different register. Schools are the reason families and employers pick a town. One post about what LPS meant for your family or your hiring reaches neighbors who never see campaign content anywhere else. Texts & DMsTHE CHANNEL THAT MATTERS MOST A message from someone who knows you beats everything else we can do, and it is not close. Five people who live in the district. One note each, in your words. The studio drafts it with you. You send it. Threads & BlueskyIF YOU\u2019RE ALREADY THERE Small local reach and almost no effort. The studio posts your story there in one tap. Don\u2019t build a presence for this. When someone pushes back Answer once, kindly, with a source. Then stop. A long argument is what pushes the thread into more feeds. Never speak for the campaign. \u201cAs a parent, here\u2019s my understanding\u2026\u201d and link to citizensforlps.org. When something false was spreading, we didn\u2019t fight it in the comments. A screenshot went to the team, and the team answered it once, and well. Neighbors who disagree are still neighbors. We were asking them for something, and we could be kind about it. Sources for every number on this site LPS: \u201cBoard Approves $10M Mill Levy Override Measure\u201d (Aug 14, 2026) LPS Superintendent\u2019s budget letter (May 29, 2026) LPS \u201cDollars and Sense\u201d budget page (read Sept 2, 2026) Citizens for LPS (Aug 19, 2026 news) Citizens for LPS: central office budget share LPS: GFOA excellence award, 31st consecutive year (June 2025) Littleton Independent, Aug 3, 2026 Arapahoe County official election results archive Arapahoe County 2026 general election results Arapahoe County Elections Colorado mill levy override law, CRS 22-54-108 Colorado Division of Property Taxation: 2026 residential school assessment rate Colorado Secretary of State 2026 election calendar GoVoteColorado (Colorado SOS voter portal) Made by volunteers who supported 4A, the LPS mill levy override. Nobody paid for this site and it costs nothing to run. It is not published by any campaign committee and was not produced with school district resources. The campaign\u2019s official home is citizensforlps.org. This toolkit is open source: see how it\u2019s made."
+  },
+  "view playbook|web, 375 wide": {
+   "build": "web:local",
+   "commit": "35a8712c3a55e7f1a9dd8470e1d9c033121fa449",
+   "file": "p/view-playbook-d23bc0/web-375-wide.webp",
+   "hash": "84b2b498109895429549a52c9b408511c942cb48a5948090c9a188a8a0a4c952",
+   "key": "89f513c7374330f0.04f192b6.c3aa9744.1",
+   "shape": "web, 375 wide",
+   "size": [
+    750,
+    1624
+   ],
+   "source": "headless Chrome 159.0.8154.112 on Linux",
+   "surface": "view playbook",
+   "time": 1798751767.4562488,
+   "words": "Skip to content The storytelling toolkit Start Share studio Profile frame The cost Playbook FOR THE TEAM How we showed up, network by network Each platform has its own manners. This is the short version for each one we used. The full plan, week by week, is in the team playbook. We were not on X. FacebookWHERE THE VOTES WERE Local groups matter more than pages. Post your story in the neighborhood and school groups you already belong to, as yourself. Comment early and kindly on other supporters\u2019 posts. The first hour decides how far a post goes. Events and live video reach grandparents. InstagramPARENTS & YOUNGER VOTERS Stories with the link sticker. Reels under a minute, captions on. Use your own photo or the card from the studio. Start an \u201cAdd Yours\u201d sticker: the LPS teacher I still think about. NextdoorNEIGHBORS AND SENIORS. CAREFUL HERE Nextdoor allows civil discussion of a local ballot measure in the main feed and does not allow over-posting about it. So one post per phase, as a resident. Why you back it. Answer questions kindly. Link to citizensforlps.org. Step back. Nobody argues in a Nextdoor thread. Repeats break the guidelines and cost goodwill. LinkedInCOLLEAGUES & LOCAL PROFESSIONALS A different register. Schools are the reason families and employers pick a town. One post about what LPS meant for your family or your hiring reaches neighbors who never see campaign content anywhere else. Texts & DMsTHE CHANNEL THAT MATTERS MOST A message from someone who knows you beats everything else we can do, and it is not close. Five people who live in the district. One note each, in your words. The studio drafts it with you. You send it. Threads & BlueskyIF YOU\u2019RE ALREADY THERE Small local reach and almost no effort. The studio posts your story there in one tap. Don\u2019t build a presence for this. When someone pushes back Answer once, kindly, with a source. Then stop. A long argument is what pushes the thread into more feeds. Never speak for the campaign. \u201cAs a parent, here\u2019s my understanding\u2026\u201d and link to citizensforlps.org. When something false was spreading, we didn\u2019t fight it in the comments. A screenshot went to the team, and the team answered it once, and well. Neighbors who disagree are still neighbors. We were asking them for something, and we could be kind about it. Sources for every number on this site LPS: \u201cBoard Approves $10M Mill Levy Override Measure\u201d (Aug 14, 2026) LPS Superintendent\u2019s budget letter (May 29, 2026) LPS \u201cDollars and Sense\u201d budget page (read Sept 2, 2026) Citizens for LPS (Aug 19, 2026 news) Citizens for LPS: central office budget share LPS: GFOA excellence award, 31st consecutive year (June 2025) Littleton Independent, Aug 3, 2026 Arapahoe County official election results archive Arapahoe County 2026 general election results Arapahoe County Elections Colorado mill levy override law, CRS 22-54-108 Colorado Division of Property Taxation: 2026 residential school assessment rate Colorado Secretary of State 2026 election calendar GoVoteColorado (Colorado SOS voter portal) Made by volunteers who supported 4A, the LPS mill levy override. Nobody paid for this site and it costs nothing to run. It is not published by any campaign committee and was not produced with school district resources. The campaign\u2019s official home is citizensforlps.org. This toolkit is open source: see how it\u2019s made."
+  },
+  "view studio|web, 1440 wide": {
+   "build": "web:local",
+   "commit": "35a8712c3a55e7f1a9dd8470e1d9c033121fa449",
+   "file": "p/view-studio-0f17a9/web-1440-wide.webp",
+   "hash": "1960192018301a481a801aa0180018801b40124819101060006019001c800000",
+   "key": "40103b5a9a3bef9e.931c0b0b.c3aa9744.1",
+   "shape": "web, 1440 wide",
+   "size": [
+    1440,
+    900
+   ],
+   "source": "headless Chrome 159.0.8154.112 on Linux",
+   "surface": "view studio",
+   "time": 1798751769.9614987,
+   "words": "Skip to content The storytelling toolkit Start Share studio Profile frame The cost Playbook THE SHARE STUDIO Four steps, and your story is out there 1 Who you are 2 Your words 3 A picture 4 Send it Who\u2019s telling this story? You do not have to explain school finance. The post that reaches a neighbor is the one only you could have written. So start with who you are. We\u2019ll offer a first line. If you\u2019re a parent If you teach or work in the schools If you graduated from these schools If your kids are grown, or you never had kids here If you run a local business I\u2019ll just write my own \u2192 Made by volunteers who supported 4A, the LPS mill levy override. Nobody paid for this site and it costs nothing to run. It is not published by any campaign committee and was not produced with school district resources. The campaign\u2019s official home is citizensforlps.org. This toolkit is open source: see how it\u2019s made."
+  },
+  "view studio|web, 375 wide": {
+   "build": "web:local",
+   "commit": "35a8712c3a55e7f1a9dd8470e1d9c033121fa449",
+   "file": "p/view-studio-0f17a9/web-375-wide.webp",
+   "hash": "84b2b484b4a4894a9b0accccc4cc9a8193408944a8c5d9d1d1d1e9d1c901c100",
+   "key": "40103b5a9a3bef9e.931c0b0b.c3aa9744.1",
+   "shape": "web, 375 wide",
+   "size": [
+    750,
+    1624
+   ],
+   "source": "headless Chrome 159.0.8154.112 on Linux",
+   "surface": "view studio",
+   "time": 1798751763.6073902,
+   "words": "Skip to content The storytelling toolkit Start Share studio Profile frame The cost Playbook THE SHARE STUDIO Four steps, and your story is out there 1 Who you are 2 Your words 3 A picture 4 Send it Who\u2019s telling this story? You do not have to explain school finance. The post that reaches a neighbor is the one only you could have written. So start with who you are. We\u2019ll offer a first line. If you\u2019re a parent If you teach or work in the schools If you graduated from these schools If your kids are grown, or you never had kids here If you run a local business I\u2019ll just write my own \u2192 Made by volunteers who supported 4A, the LPS mill levy override. Nobody paid for this site and it costs nothing to run. It is not published by any campaign committee and was not produced with school district resources. The campaign\u2019s official home is citizensforlps.org. This toolkit is open source: see how it\u2019s made."
+  }
+ },
+ "version": 1
+}
